@@ -1,0 +1,17 @@
+{
+  "name": "multilingual-collection-search",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multilingual collection-title lookup with single, equal-group and cross-language batch modes, invariant candidate ordering and accession numbers.",
+  "main": "server.js",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "serve": "bash scripts/serve.sh",
+    "fixtures": "node tools/make-fixtures.js",
+    "test": "node test/run.js",
+    "test:ui": "node test/ui-harness.js",
+    "bench": "node bench/load.js --seconds=30",
+    "check": "bash scripts/check.sh"
+  }
+}

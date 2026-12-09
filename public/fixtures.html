@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>40 条固定对照查询</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="bar">
+  <h1>多语言藏品题名查询</h1>
+  <nav>
+    <a href="/">查询</a>
+    <a href="/fixtures.html" class="on">40 条对照</a>
+    <a href="/api/healthz">状态</a>
+  </nav>
+</header>
+
+<main>
+  <section class="panel">
+    <p class="hint">40 条固定查询作为对照基准：覆盖短译名、六十词介绍、空译名，以及恰好满组的等长小组与跨语种混组。每条都附有序号、作品归属与原馆藏号的预期结果。</p>
+    <div class="controls">
+      <button id="verify" class="primary">实跑校验全部 40 条</button>
+      <span id="verify-status" class="hint"></span>
+    </div>
+  </section>
+  <section id="list" class="results"></section>
+</main>
+
+<script src="/fixtures.js"></script>
+</body>
+</html>

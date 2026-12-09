@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>多语言藏品题名查询</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="bar">
+  <h1>多语言藏品题名查询</h1>
+  <nav>
+    <a href="/" class="on">查询</a>
+    <a href="/fixtures.html">40 条对照</a>
+    <a href="/api/healthz">状态</a>
+  </nav>
+</header>
+
+<main>
+  <section class="panel">
+    <div class="mode-switch" id="modes" role="tablist">
+      <button data-mode="single" class="on" role="tab">单查</button>
+      <button data-mode="equal" role="tab">等长小组</button>
+      <button data-mode="mixed" role="tab">跨语种混组</button>
+    </div>
+
+    <div id="single-pane" class="pane">
+      <label class="field">
+        <span>查询内容</span>
+        <textarea id="single-text" rows="5" placeholder="输入短译名如 雪壶，或粘贴六十词介绍">雪壶</textarea>
+      </label>
+      <div class="controls">
+        <label>语种
+          <select id="single-lang">
+            <option value="auto">自动识别</option>
+            <option value="zh">中文</option>
+            <option value="en">English</option>
+            <option value="fr">Français</option>
+            <option value="de">Deutsch</option>
+            <option value="ja">日本語</option>
+          </select>
+        </label>
+        <label>末词保留
+          <input id="single-limit" type="number" min="1" max="60" value="60">
+        </label>
+        <button id="single-go" class="primary">查询前十</button>
+      </div>
+    </div>
+
+    <div id="equal-pane" class="pane" hidden>
+      <p class="hint">同语种等长小组，最多 8 项。每一项独立评分；移动位置或改变邻项长度都不应改变结果。留空输入可测试空译名。</p>
+      <label class="field"><span>组语种</span>
+        <select id="equal-lang">
+          <option value="zh">中文</option>
+          <option value="en">English</option>
+          <option value="fr">Français</option>
+          <option value="de">Deutsch</option>
+          <option value="ja">日本語</option>
+        </select>
+      </label>
+      <div id="equal-inputs" class="members"></div>
+      <div class="controls">
+        <button id="equal-add">增加一项</button>
+        <button id="equal-shuffle">随机重排</button>
+        <button id="equal-go" class="primary">查询小组</button>
+      </div>
+    </div>
+
+    <div id="mixed-pane" class="pane" hidden>
+      <p class="hint">跨语种混组，最多 8 项，每项选择自己的语种。结果按项独立返回，合并视图仅供浏览。</p>
+      <div id="mixed-inputs" class="members"></div>
+      <div class="controls">
+        <button id="mixed-add">增加一项</button>
+        <button id="mixed-shuffle">随机重排</button>
+        <button id="mixed-go" class="primary">查询混组</button>
+      </div>
+    </div>
+
+    <div id="status" class="status"></div>
+  </section>
+
+  <section id="results" class="results"></section>
+</main>
+
+<script src="/app.js"></script>
+</body>
+</html>

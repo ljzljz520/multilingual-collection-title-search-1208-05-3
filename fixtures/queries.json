@@ -1,0 +1,4277 @@
+{
+  "description": "40 fixed comparison queries over the deterministic catalog",
+  "count": 40,
+  "queries": [
+    {
+      "id": "short-zh",
+      "label": "短译名 zh: 雪壶",
+      "mode": "single",
+      "lang": "zh",
+      "text": "雪壶",
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W001180",
+          "accession": "故1001180",
+          "title": "雪壶",
+          "score": 22.83714
+        },
+        {
+          "rank": 2,
+          "workId": "W001320",
+          "accession": "故1001320",
+          "title": "雪壶",
+          "score": 22.83714
+        },
+        {
+          "rank": 3,
+          "workId": "W001553",
+          "accession": "沪1001553",
+          "title": "雪壶",
+          "score": 22.83714
+        },
+        {
+          "rank": 4,
+          "workId": "W001964",
+          "accession": "故1001964",
+          "title": "雪壶",
+          "score": 22.83714
+        },
+        {
+          "rank": 5,
+          "workId": "W003529",
+          "accession": "沪1003529",
+          "title": "雪壶",
+          "score": 22.83714
+        },
+        {
+          "rank": 6,
+          "workId": "W005516",
+          "accession": "故1005516",
+          "title": "雪壶",
+          "score": 22.83714
+        },
+        {
+          "rank": 7,
+          "workId": "W000253",
+          "accession": "沪1000253",
+          "title": "雪壶",
+          "score": 22.743153
+        },
+        {
+          "rank": 8,
+          "workId": "W000901",
+          "accession": "沪1000901",
+          "title": "雪壶",
+          "score": 22.743153
+        },
+        {
+          "rank": 9,
+          "workId": "W001053",
+          "accession": "沪1001053",
+          "title": "雪壶",
+          "score": 22.743153
+        },
+        {
+          "rank": 10,
+          "workId": "W002172",
+          "accession": "故1002172",
+          "title": "雪壶",
+          "score": 22.743153
+        }
+      ]
+    },
+    {
+      "id": "short-en",
+      "label": "短译名 en: snow pot",
+      "mode": "single",
+      "lang": "en",
+      "text": "snow pot",
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W000309",
+          "accession": "沪1000309",
+          "title": "snow pot",
+          "score": 14.530205
+        },
+        {
+          "rank": 2,
+          "workId": "W000840",
+          "accession": "故1000840",
+          "title": "snow pot",
+          "score": 14.530205
+        },
+        {
+          "rank": 3,
+          "workId": "W001053",
+          "accession": "沪1001053",
+          "title": "snow pot",
+          "score": 14.530205
+        },
+        {
+          "rank": 4,
+          "workId": "W001128",
+          "accession": "故1001128",
+          "title": "snow pot",
+          "score": 14.530205
+        },
+        {
+          "rank": 5,
+          "workId": "W001180",
+          "accession": "故1001180",
+          "title": "snow pot",
+          "score": 14.530205
+        },
+        {
+          "rank": 6,
+          "workId": "W001553",
+          "accession": "沪1001553",
+          "title": "snow pot",
+          "score": 14.530205
+        },
+        {
+          "rank": 7,
+          "workId": "W001964",
+          "accession": "故1001964",
+          "title": "snow pot",
+          "score": 14.530205
+        },
+        {
+          "rank": 8,
+          "workId": "W002172",
+          "accession": "故1002172",
+          "title": "snow pot",
+          "score": 14.530205
+        },
+        {
+          "rank": 9,
+          "workId": "W003208",
+          "accession": "故1003208",
+          "title": "snow pot",
+          "score": 14.530205
+        },
+        {
+          "rank": 10,
+          "workId": "W003421",
+          "accession": "沪1003421",
+          "title": "snow pot",
+          "score": 14.530205
+        }
+      ]
+    },
+    {
+      "id": "short-fr",
+      "label": "短译名 fr: pot neige",
+      "mode": "single",
+      "lang": "fr",
+      "text": "pot neige",
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W000309",
+          "accession": "沪1000309",
+          "title": "pot neige",
+          "score": 14.541365
+        },
+        {
+          "rank": 2,
+          "workId": "W001053",
+          "accession": "沪1001053",
+          "title": "pot neige",
+          "score": 14.541365
+        },
+        {
+          "rank": 3,
+          "workId": "W001128",
+          "accession": "故1001128",
+          "title": "pot neige",
+          "score": 14.541365
+        },
+        {
+          "rank": 4,
+          "workId": "W001180",
+          "accession": "故1001180",
+          "title": "pot neige",
+          "score": 14.541365
+        },
+        {
+          "rank": 5,
+          "workId": "W001964",
+          "accession": "故1001964",
+          "title": "pot neige",
+          "score": 14.541365
+        },
+        {
+          "rank": 6,
+          "workId": "W003357",
+          "accession": "沪1003357",
+          "title": "pot neige",
+          "score": 14.541365
+        },
+        {
+          "rank": 7,
+          "workId": "W003421",
+          "accession": "沪1003421",
+          "title": "pot neige",
+          "score": 14.541365
+        },
+        {
+          "rank": 8,
+          "workId": "W003505",
+          "accession": "沪1003505",
+          "title": "pot neige",
+          "score": 14.541365
+        },
+        {
+          "rank": 9,
+          "workId": "W003529",
+          "accession": "沪1003529",
+          "title": "pot neige",
+          "score": 14.541365
+        },
+        {
+          "rank": 10,
+          "workId": "W003612",
+          "accession": "故1003612",
+          "title": "pot neige",
+          "score": 14.541365
+        }
+      ]
+    },
+    {
+      "id": "short-de",
+      "label": "短译名 de: Schnee Krug",
+      "mode": "single",
+      "lang": "de",
+      "text": "Schnee Krug",
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W000840",
+          "accession": "故1000840",
+          "title": "Schnee Krug",
+          "score": 13.778668
+        },
+        {
+          "rank": 2,
+          "workId": "W001128",
+          "accession": "故1001128",
+          "title": "Schnee Krug",
+          "score": 13.778668
+        },
+        {
+          "rank": 3,
+          "workId": "W001180",
+          "accession": "故1001180",
+          "title": "Schnee Krug",
+          "score": 13.778668
+        },
+        {
+          "rank": 4,
+          "workId": "W001320",
+          "accession": "故1001320",
+          "title": "Schnee Krug",
+          "score": 13.778668
+        },
+        {
+          "rank": 5,
+          "workId": "W001476",
+          "accession": "故1001476",
+          "title": "Schnee Krug",
+          "score": 13.778668
+        },
+        {
+          "rank": 6,
+          "workId": "W001964",
+          "accession": "故1001964",
+          "title": "Schnee Krug",
+          "score": 13.778668
+        },
+        {
+          "rank": 7,
+          "workId": "W002172",
+          "accession": "故1002172",
+          "title": "Schnee Krug",
+          "score": 13.778668
+        },
+        {
+          "rank": 8,
+          "workId": "W002360",
+          "accession": "故1002360",
+          "title": "Schnee Krug",
+          "score": 13.778668
+        },
+        {
+          "rank": 9,
+          "workId": "W003208",
+          "accession": "故1003208",
+          "title": "Schnee Krug",
+          "score": 13.778668
+        },
+        {
+          "rank": 10,
+          "workId": "W003452",
+          "accession": "故1003452",
+          "title": "Schnee Krug",
+          "score": 13.778668
+        }
+      ]
+    },
+    {
+      "id": "short-ja",
+      "label": "短译名 ja: 雪壺",
+      "mode": "single",
+      "lang": "ja",
+      "text": "雪壺",
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W001180",
+          "accession": "故1001180",
+          "title": "雪壺",
+          "score": 22.885857
+        },
+        {
+          "rank": 2,
+          "workId": "W005605",
+          "accession": "沪1005605",
+          "title": "雪壺",
+          "score": 22.885857
+        },
+        {
+          "rank": 3,
+          "workId": "W001553",
+          "accession": "沪1001553",
+          "title": "雪壺",
+          "score": 22.839437
+        },
+        {
+          "rank": 4,
+          "workId": "W001964",
+          "accession": "故1001964",
+          "title": "雪壺",
+          "score": 22.839437
+        },
+        {
+          "rank": 5,
+          "workId": "W003421",
+          "accession": "沪1003421",
+          "title": "雪壺",
+          "score": 22.839437
+        },
+        {
+          "rank": 6,
+          "workId": "W003505",
+          "accession": "沪1003505",
+          "title": "雪壺",
+          "score": 22.839437
+        },
+        {
+          "rank": 7,
+          "workId": "W005485",
+          "accession": "沪1005485",
+          "title": "雪壺",
+          "score": 22.839437
+        },
+        {
+          "rank": 8,
+          "workId": "W000901",
+          "accession": "沪1000901",
+          "title": "雪壺",
+          "score": 22.793267
+        },
+        {
+          "rank": 9,
+          "workId": "W001320",
+          "accession": "故1001320",
+          "title": "雪壺",
+          "score": 22.793267
+        },
+        {
+          "rank": 10,
+          "workId": "W003529",
+          "accession": "沪1003529",
+          "title": "雪壺",
+          "score": 22.793267
+        }
+      ]
+    },
+    {
+      "id": "intro-3-zh",
+      "label": "六十词介绍 zh: W000003",
+      "mode": "single",
+      "lang": "zh",
+      "text": "青 及 木 有 碗 藏品 竹 见 髹漆 和 矮 保存 汉 及 乐器 有 碗 状态 包浆 见 木 和 青 较为 辽宁省博物馆 及 竹 有 髹漆 完好 登记 见 矮 和 汉 造型 登 记 藏 品 藏 品 年 代 状 态 色 泽 藏 品 流 畅 通 体 囊 匣 流 畅 登 竹碗",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W000003",
+          "accession": "辽1000003",
+          "title": "青碗",
+          "score": 91.043765
+        },
+        {
+          "rank": 2,
+          "workId": "W002463",
+          "accession": "辽1002463",
+          "title": "黑珠",
+          "score": 39.656083
+        },
+        {
+          "rank": 3,
+          "workId": "W000963",
+          "accession": "辽1000963",
+          "title": "青笙",
+          "score": 39.566267
+        },
+        {
+          "rank": 4,
+          "workId": "W002487",
+          "accession": "辽1002487",
+          "title": "青觥",
+          "score": 38.753808
+        },
+        {
+          "rank": 5,
+          "workId": "W000179",
+          "accession": "辽1000179",
+          "title": "青壶",
+          "score": 37.460619
+        },
+        {
+          "rank": 6,
+          "workId": "W005103",
+          "accession": "辽1005103",
+          "title": "青俑",
+          "score": 37.209872
+        },
+        {
+          "rank": 7,
+          "workId": "W003551",
+          "accession": "辽1003551",
+          "title": "铜碗",
+          "score": 36.803024
+        },
+        {
+          "rank": 8,
+          "workId": "W004815",
+          "accession": "辽1004815",
+          "title": "靛鼓",
+          "score": 36.636222
+        },
+        {
+          "rank": 9,
+          "workId": "W002013",
+          "accession": "沪1002013",
+          "title": "紫碗",
+          "score": 36.312762
+        },
+        {
+          "rank": 10,
+          "workId": "W000363",
+          "accession": "辽1000363",
+          "title": "青钟",
+          "score": 36.240889
+        }
+      ]
+    },
+    {
+      "id": "intro-3-en",
+      "label": "六十词介绍 en: W000003",
+      "mode": "single",
+      "lang": "en",
+      "text": "azure this wood bowl object bamboo in lacquered and low preserved Han with instrument an bowl condition patina in wood and azure rather Liaoning_Provincial_Museum with bamboo an lacquered intact registered in low Han form object object record defined archive colour defined weight weight fine fine object object object object surface preserved object even overall decoration weight form preserved object bamboo-bowl",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W000003",
+          "accession": "辽1000003",
+          "title": "azure bowl",
+          "score": 50.63741
+        },
+        {
+          "rank": 2,
+          "workId": "W002487",
+          "accession": "辽1002487",
+          "title": "azure wine-vessel",
+          "score": 26.73757
+        },
+        {
+          "rank": 3,
+          "workId": "W000831",
+          "accession": "辽1000831",
+          "title": "azure plate",
+          "score": 25.793786
+        },
+        {
+          "rank": 4,
+          "workId": "W000055",
+          "accession": "辽1000055",
+          "title": "snow bowl",
+          "score": 24.181773
+        },
+        {
+          "rank": 5,
+          "workId": "W001142",
+          "accession": "陕1001142",
+          "title": "azure bowl",
+          "score": 23.983327
+        },
+        {
+          "rank": 6,
+          "workId": "W004815",
+          "accession": "辽1004815",
+          "title": "indigo drum",
+          "score": 23.547196
+        },
+        {
+          "rank": 7,
+          "workId": "W003551",
+          "accession": "辽1003551",
+          "title": "bronze bowl",
+          "score": 23.328854
+        },
+        {
+          "rank": 8,
+          "workId": "W002723",
+          "accession": "辽1002723",
+          "title": "azure bowl",
+          "score": 22.979249
+        },
+        {
+          "rank": 9,
+          "workId": "W002775",
+          "accession": "辽1002775",
+          "title": "snow bowl",
+          "score": 22.917491
+        },
+        {
+          "rank": 10,
+          "workId": "W000227",
+          "accession": "辽1000227",
+          "title": "dew bowl",
+          "score": 22.748675
+        }
+      ]
+    },
+    {
+      "id": "intro-3-fr",
+      "label": "六十词介绍 fr: W000003",
+      "mode": "single",
+      "lang": "fr",
+      "text": "azur du bois sur bol objet bambou avec laqué bas conservé Han de instrument bol état patine dans bois la azur plutôt Musée_provincial_du_Liaoning les bambou en laqué intact enregistré dans bas la Han forme essentiellement ancienne_collection objet conservé conservé précis couleur uniforme forme conservé objet fluide ancienne_collection objet état intact registre objet ensemble époque surface précis ancienne_collection surface intact bol-bambou",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W000003",
+          "accession": "辽1000003",
+          "title": "bol azur",
+          "score": 50.367679
+        },
+        {
+          "rank": 2,
+          "workId": "W002723",
+          "accession": "辽1002723",
+          "title": "bol azur",
+          "score": 26.937565
+        },
+        {
+          "rank": 3,
+          "workId": "W005103",
+          "accession": "辽1005103",
+          "title": "figurine azur",
+          "score": 24.866558
+        },
+        {
+          "rank": 4,
+          "workId": "W000227",
+          "accession": "辽1000227",
+          "title": "bol rosée",
+          "score": 24.780484
+        },
+        {
+          "rank": 5,
+          "workId": "W002487",
+          "accession": "辽1002487",
+          "title": "gobelet azur",
+          "score": 24.725467
+        },
+        {
+          "rank": 6,
+          "workId": "W002109",
+          "accession": "沪1002109",
+          "title": "bol azur",
+          "score": 24.38151
+        },
+        {
+          "rank": 7,
+          "workId": "W002211",
+          "accession": "辽1002211",
+          "title": "plat-à-grains azur",
+          "score": 24.27948
+        },
+        {
+          "rank": 8,
+          "workId": "W003551",
+          "accession": "辽1003551",
+          "title": "bol bronze",
+          "score": 24.186541
+        },
+        {
+          "rank": 9,
+          "workId": "W000254",
+          "accession": "陕1000254",
+          "title": "pot azur",
+          "score": 24.096332
+        },
+        {
+          "rank": 10,
+          "workId": "W003544",
+          "accession": "故1003544",
+          "title": "bol azur",
+          "score": 24.058997
+        }
+      ]
+    },
+    {
+      "id": "intro-3-de",
+      "label": "六十词介绍 de: W000003",
+      "mode": "single",
+      "lang": "de",
+      "text": "azurblau und Holz Schale Objekt Bambus eine lackiert das niedrig erhalten Han des Instrument Schale Zustand Patina ein Holz die azurblau ziemlich Provinzmuseum_Liaoning das Bambus lackiert intakt registriert im niedrig Han Form Zustand regelmäßig Zustand Objekt Zustand Zustand Farbe Form insgesamt Objekt Zustand regelmäßig Herkunft Zustand Herkunft Linie überwiegend überwiegend überwiegend Form insgesamt Altbestand klar regelmäßig Objekt Ausführung erhalten BambusSchale",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W000003",
+          "accession": "辽1000003",
+          "title": "azurblau Schale",
+          "score": 56.675802
+        },
+        {
+          "rank": 2,
+          "workId": "W002487",
+          "accession": "辽1002487",
+          "title": "azurblau Weinbecher",
+          "score": 26.45457
+        },
+        {
+          "rank": 3,
+          "workId": "W000831",
+          "accession": "辽1000831",
+          "title": "azurblau Teller",
+          "score": 26.127696
+        },
+        {
+          "rank": 4,
+          "workId": "W001897",
+          "accession": "沪1001897",
+          "title": "Tau Schale",
+          "score": 25.488177
+        },
+        {
+          "rank": 5,
+          "workId": "W001142",
+          "accession": "陕1001142",
+          "title": "azurblau Schale",
+          "score": 24.731131
+        },
+        {
+          "rank": 6,
+          "workId": "W000768",
+          "accession": "故1000768",
+          "title": "rosig Schale",
+          "score": 24.552632
+        },
+        {
+          "rank": 7,
+          "workId": "W002723",
+          "accession": "辽1002723",
+          "title": "azurblau Schale",
+          "score": 23.797009
+        },
+        {
+          "rank": 8,
+          "workId": "W001382",
+          "accession": "陕1001382",
+          "title": "karmesin Schale",
+          "score": 22.941813
+        },
+        {
+          "rank": 9,
+          "workId": "W005347",
+          "accession": "辽1005347",
+          "title": "azurblau Dreifuß",
+          "score": 22.771826
+        },
+        {
+          "rank": 10,
+          "workId": "W000963",
+          "accession": "辽1000963",
+          "title": "azurblau Mundorgel",
+          "score": 22.740757
+        }
+      ]
+    },
+    {
+      "id": "intro-3-ja",
+      "label": "六十词介绍 ja: W000003",
+      "mode": "single",
+      "lang": "ja",
+      "text": "青 に 木 件 碗 資料 竹 は 漆塗 を 低 保存 漢 に 楽器 碗 状態 包漿 件 木 青 やや 遼寧省博物館 が 竹 漆塗 完好 登録 も 低 漢 造形 保 存 状 態 状 態 表 面 明 確 記 録 資 料 寸 法 状 態 明 瞭 収 蔵 旧 蔵 状 態 状 竹碗",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W000003",
+          "accession": "辽1000003",
+          "title": "青碗",
+          "score": 90.875923
+        },
+        {
+          "rank": 2,
+          "workId": "W004815",
+          "accession": "辽1004815",
+          "title": "藍鼓",
+          "score": 44.433457
+        },
+        {
+          "rank": 3,
+          "workId": "W000963",
+          "accession": "辽1000963",
+          "title": "青笙",
+          "score": 43.856957
+        },
+        {
+          "rank": 4,
+          "workId": "W001227",
+          "accession": "辽1001227",
+          "title": "雪印",
+          "score": 41.437788
+        },
+        {
+          "rank": 5,
+          "workId": "W002463",
+          "accession": "辽1002463",
+          "title": "黒珠",
+          "score": 40.965582
+        },
+        {
+          "rank": 6,
+          "workId": "W005103",
+          "accession": "辽1005103",
+          "title": "青俑",
+          "score": 40.503041
+        },
+        {
+          "rank": 7,
+          "workId": "W000698",
+          "accession": "陕1000698",
+          "title": "黄箱",
+          "score": 38.831433
+        },
+        {
+          "rank": 8,
+          "workId": "W003171",
+          "accession": "辽1003171",
+          "title": "青笛",
+          "score": 38.663679
+        },
+        {
+          "rank": 9,
+          "workId": "W000831",
+          "accession": "辽1000831",
+          "title": "青皿",
+          "score": 38.638955
+        },
+        {
+          "rank": 10,
+          "workId": "W000423",
+          "accession": "辽1000423",
+          "title": "青杖",
+          "score": 38.368523
+        }
+      ]
+    },
+    {
+      "id": "intro-77-zh",
+      "label": "六十词介绍 zh: W000077",
+      "mode": "single",
+      "lang": "zh",
+      "text": "雪 此 木 并 像 藏品 梅 的 绘 之 方 保存 汉 此 日用 并 像 状态 冲线 的 木 之 雪 较为 上海博物馆 此 梅 并 绘 完好 描述 的 方 汉 纹饰 状 态 基 本 较 为 表 面 流 畅 完 好 工 艺 来 源 旧 藏 档 案 来 源 状 态 梅像",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W000077",
+          "accession": "沪1000077",
+          "title": "雪像",
+          "score": 81.185369
+        },
+        {
+          "rank": 2,
+          "workId": "W005397",
+          "accession": "沪1005397",
+          "title": "黑像",
+          "score": 42.107084
+        },
+        {
+          "rank": 3,
+          "workId": "W003917",
+          "accession": "沪1003917",
+          "title": "青笙",
+          "score": 39.33412
+        },
+        {
+          "rank": 4,
+          "workId": "W000289",
+          "accession": "沪1000289",
+          "title": "雪匜",
+          "score": 38.489998
+        },
+        {
+          "rank": 5,
+          "workId": "W003857",
+          "accession": "沪1003857",
+          "title": "雪珠",
+          "score": 37.105586
+        },
+        {
+          "rank": 6,
+          "workId": "W003593",
+          "accession": "沪1003593",
+          "title": "黄像",
+          "score": 37.050496
+        },
+        {
+          "rank": 7,
+          "workId": "W004233",
+          "accession": "沪1004233",
+          "title": "雪戈",
+          "score": 36.964163
+        },
+        {
+          "rank": 8,
+          "workId": "W001757",
+          "accession": "沪1001757",
+          "title": "绛璧",
+          "score": 36.875628
+        },
+        {
+          "rank": 9,
+          "workId": "W000977",
+          "accession": "沪1000977",
+          "title": "雪匜",
+          "score": 36.413286
+        },
+        {
+          "rank": 10,
+          "workId": "W001277",
+          "accession": "沪1001277",
+          "title": "朱镜",
+          "score": 36.410224
+        }
+      ]
+    },
+    {
+      "id": "intro-77-en",
+      "label": "六十词介绍 en: W000077",
+      "mode": "single",
+      "lang": "en",
+      "text": "snow from wood statue object plum by painted this square preserved Han is daily_use statue condition hairline on wood snow rather Shanghai_Museum with plum an painted intact description in square Han decoration old_collection preserved object provenance object condition even mainly archive archive regular form even provenance archive fluent object object registered rather archive preserved registered regular object even object plum-statue",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W000077",
+          "accession": "沪1000077",
+          "title": "snow statue",
+          "score": 49.126732
+        },
+        {
+          "rank": 2,
+          "workId": "W005397",
+          "accession": "沪1005397",
+          "title": "black statue",
+          "score": 30.259752
+        },
+        {
+          "rank": 3,
+          "workId": "W003604",
+          "accession": "故1003604",
+          "title": "plain statue",
+          "score": 28.493814
+        },
+        {
+          "rank": 4,
+          "workId": "W001771",
+          "accession": "辽1001771",
+          "title": "snow statue",
+          "score": 26.759294
+        },
+        {
+          "rank": 5,
+          "workId": "W003593",
+          "accession": "沪1003593",
+          "title": "yellow statue",
+          "score": 26.650483
+        },
+        {
+          "rank": 6,
+          "workId": "W005940",
+          "accession": "故1005940",
+          "title": "dew statue",
+          "score": 25.021451
+        },
+        {
+          "rank": 7,
+          "workId": "W002661",
+          "accession": "沪1002661",
+          "title": "azure statue",
+          "score": 24.82633
+        },
+        {
+          "rank": 8,
+          "workId": "W003004",
+          "accession": "故1003004",
+          "title": "snow bead",
+          "score": 24.404623
+        },
+        {
+          "rank": 9,
+          "workId": "W003523",
+          "accession": "辽1003523",
+          "title": "snow statue",
+          "score": 24.357791
+        },
+        {
+          "rank": 10,
+          "workId": "W005288",
+          "accession": "故1005288",
+          "title": "snow pouring-vessel",
+          "score": 24.248245
+        }
+      ]
+    },
+    {
+      "id": "intro-77-fr",
+      "label": "六十词介绍 fr: W000077",
+      "mode": "single",
+      "lang": "fr",
+      "text": "neige et bois statue objet prunier un peint carré conservé Han du usage sur statue état fêlure avec bois de neige plutôt Musée_de_Shanghai du prunier peint intact description sur carré Han décor époque précis archive net intact objet surface précis acquis registre objet objet objet ligne essentiellement poids poids objet conservé ligne conservé conservé état objet archive surface précis statue-prunier",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W000077",
+          "accession": "沪1000077",
+          "title": "statue neige",
+          "score": 46.32013
+        },
+        {
+          "rank": 2,
+          "workId": "W005397",
+          "accession": "沪1005397",
+          "title": "statue noir",
+          "score": 28.057882
+        },
+        {
+          "rank": 3,
+          "workId": "W003593",
+          "accession": "沪1003593",
+          "title": "statue jaune",
+          "score": 27.127062
+        },
+        {
+          "rank": 4,
+          "workId": "W001771",
+          "accession": "辽1001771",
+          "title": "statue neige",
+          "score": 27.053579
+        },
+        {
+          "rank": 5,
+          "workId": "W000812",
+          "accession": "故1000812",
+          "title": "tablette neige",
+          "score": 23.872793
+        },
+        {
+          "rank": 6,
+          "workId": "W004989",
+          "accession": "沪1004989",
+          "title": "statue rosée",
+          "score": 23.794327
+        },
+        {
+          "rank": 7,
+          "workId": "W003597",
+          "accession": "沪1003597",
+          "title": "statue neige",
+          "score": 23.344223
+        },
+        {
+          "rank": 8,
+          "workId": "W002661",
+          "accession": "沪1002661",
+          "title": "statue azur",
+          "score": 22.741573
+        },
+        {
+          "rank": 9,
+          "workId": "W004723",
+          "accession": "辽1004723",
+          "title": "statue neige",
+          "score": 22.693908
+        },
+        {
+          "rank": 10,
+          "workId": "W000102",
+          "accession": "陕1000102",
+          "title": "statue neige",
+          "score": 22.687676
+        }
+      ]
+    },
+    {
+      "id": "intro-77-de",
+      "label": "六十词介绍 de: W000077",
+      "mode": "single",
+      "lang": "de",
+      "text": "Schnee von Holz Statue Objekt Pflaume aus bemalt quadratisch erhalten Han und Alltag Statue Zustand Haarriss eine Holz Schnee ziemlich Shanghai-Museum das Pflaume bemalt intakt Beschreibung im quadratisch der Han Dekor Beschreibung Gewicht Zustand Aufzeichnung Vollständigkeit bestimmt Objekt insgesamt Objekt klar Archiv Vollständigkeit erhalten Zustand regelmäßig erhalten Objekt Zustand gleichmäßig Kassette fein Objekt Ausführung registriert Depot regelmäßig Kassette überwiegend PflaumeStatue",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W000077",
+          "accession": "沪1000077",
+          "title": "Schnee Statue",
+          "score": 57.180657
+        },
+        {
+          "rank": 2,
+          "workId": "W001771",
+          "accession": "辽1001771",
+          "title": "Schnee Statue",
+          "score": 32.954054
+        },
+        {
+          "rank": 3,
+          "workId": "W002335",
+          "accession": "辽1002335",
+          "title": "rot Statue",
+          "score": 30.917148
+        },
+        {
+          "rank": 4,
+          "workId": "W002409",
+          "accession": "沪1002409",
+          "title": "silbern Statue",
+          "score": 30.808996
+        },
+        {
+          "rank": 5,
+          "workId": "W005397",
+          "accession": "沪1005397",
+          "title": "schwarz Statue",
+          "score": 30.771042
+        },
+        {
+          "rank": 6,
+          "workId": "W004931",
+          "accession": "辽1004931",
+          "title": "Schnee Statue",
+          "score": 30.722328
+        },
+        {
+          "rank": 7,
+          "workId": "W003593",
+          "accession": "沪1003593",
+          "title": "gelb Statue",
+          "score": 30.056444
+        },
+        {
+          "rank": 8,
+          "workId": "W003523",
+          "accession": "辽1003523",
+          "title": "Schnee Statue",
+          "score": 29.193616
+        },
+        {
+          "rank": 9,
+          "workId": "W004143",
+          "accession": "辽1004143",
+          "title": "schlicht Statue",
+          "score": 28.307778
+        },
+        {
+          "rank": 10,
+          "workId": "W000555",
+          "accession": "辽1000555",
+          "title": "kupfern Statue",
+          "score": 27.988979
+        }
+      ]
+    },
+    {
+      "id": "intro-77-ja",
+      "label": "六十词介绍 ja: W000077",
+      "mode": "single",
+      "lang": "ja",
+      "text": "雪 と 木 より 像 資料 梅 の 描 方 保存 漢 で 日用品 像 状態 貫入 は 木 雪 やや 上海博物館 を 梅 描 完好 記載 この 方 漢 文様 全 体 箱 完 好 資 料 完 好 保 存 重 量 年 代 資 料 登 録 庫 房 整 然 色 合 い 造 形 梅像",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W000077",
+          "accession": "沪1000077",
+          "title": "雪像",
+          "score": 89.798132
+        },
+        {
+          "rank": 2,
+          "workId": "W005397",
+          "accession": "沪1005397",
+          "title": "黒像",
+          "score": 46.218999
+        },
+        {
+          "rank": 3,
+          "workId": "W001637",
+          "accession": "沪1001637",
+          "title": "青匜",
+          "score": 46.122789
+        },
+        {
+          "rank": 4,
+          "workId": "W003857",
+          "accession": "沪1003857",
+          "title": "雪珠",
+          "score": 45.663398
+        },
+        {
+          "rank": 5,
+          "workId": "W000101",
+          "accession": "沪1000101",
+          "title": "赤瑟",
+          "score": 44.554415
+        },
+        {
+          "rank": 6,
+          "workId": "W000555",
+          "accession": "辽1000555",
+          "title": "銅像",
+          "score": 43.724564
+        },
+        {
+          "rank": 7,
+          "workId": "W001189",
+          "accession": "沪1001189",
+          "title": "雪架",
+          "score": 43.152544
+        },
+        {
+          "rank": 8,
+          "workId": "W001757",
+          "accession": "沪1001757",
+          "title": "緋璧",
+          "score": 42.920754
+        },
+        {
+          "rank": 9,
+          "workId": "W003604",
+          "accession": "故1003604",
+          "title": "素像",
+          "score": 42.586333
+        },
+        {
+          "rank": 10,
+          "workId": "W005875",
+          "accession": "辽1005875",
+          "title": "藍刀",
+          "score": 42.347554
+        }
+      ]
+    },
+    {
+      "id": "intro-1201-zh",
+      "label": "六十词介绍 zh: W001201",
+      "mode": "single",
+      "lang": "zh",
+      "text": "雪 与 陶 盏 藏品 竹 件 描金 方 保存 唐 的 陈设 之 盏 状态 冰裂 此 陶 雪 较为 上海博物馆 并 竹 描金 完好 均匀 及 方 唐 年代 较 为 描 述 完 好 清 晰 描 述 通 体 通 体 来 源 档 案 表 面 状 态 保 存 基 本 藏 品 竹盏",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W001201",
+          "accession": "沪1001201",
+          "title": "雪盏",
+          "score": 80.086375
+        },
+        {
+          "rank": 2,
+          "workId": "W005701",
+          "accession": "沪1005701",
+          "title": "雪盏",
+          "score": 51.725487
+        },
+        {
+          "rank": 3,
+          "workId": "W004689",
+          "accession": "沪1004689",
+          "title": "银盏",
+          "score": 48.197857
+        },
+        {
+          "rank": 4,
+          "workId": "W001441",
+          "accession": "沪1001441",
+          "title": "雪镯",
+          "score": 44.934762
+        },
+        {
+          "rank": 5,
+          "workId": "W005161",
+          "accession": "沪1005161",
+          "title": "银鼎",
+          "score": 40.974205
+        },
+        {
+          "rank": 6,
+          "workId": "W001353",
+          "accession": "沪1001353",
+          "title": "金盏",
+          "score": 40.439514
+        },
+        {
+          "rank": 7,
+          "workId": "W005068",
+          "accession": "故1005068",
+          "title": "碧盏",
+          "score": 40.09756
+        },
+        {
+          "rank": 8,
+          "workId": "W004411",
+          "accession": "辽1004411",
+          "title": "墨匜",
+          "score": 39.73259
+        },
+        {
+          "rank": 9,
+          "workId": "W004422",
+          "accession": "陕1004422",
+          "title": "雪盏",
+          "score": 39.313886
+        },
+        {
+          "rank": 10,
+          "workId": "W000901",
+          "accession": "沪1000901",
+          "title": "雪壶",
+          "score": 39.31337
+        }
+      ]
+    },
+    {
+      "id": "intro-1201-en",
+      "label": "六十词介绍 en: W001201",
+      "mode": "single",
+      "lang": "en",
+      "text": "snow and earthenware saucer object bamboo a gilt square preserved Tang the display is saucer condition icecrackle from earthenware by snow rather Shanghai_Museum the bamboo gilt intact even is square Tang period preserved object mainly old_collection form fine colour object archive mainly object preserved period surface dimensions acquired rather defined object integrity object regular fine preserved registered object surface bamboo-saucer",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W001201",
+          "accession": "沪1001201",
+          "title": "snow saucer",
+          "score": 46.696638
+        },
+        {
+          "rank": 2,
+          "workId": "W002264",
+          "accession": "故1002264",
+          "title": "snow saucer",
+          "score": 28.769937
+        },
+        {
+          "rank": 3,
+          "workId": "W005068",
+          "accession": "故1005068",
+          "title": "jade saucer",
+          "score": 27.297367
+        },
+        {
+          "rank": 4,
+          "workId": "W005701",
+          "accession": "沪1005701",
+          "title": "snow saucer",
+          "score": 27.077103
+        },
+        {
+          "rank": 5,
+          "workId": "W001331",
+          "accession": "辽1001331",
+          "title": "snow saucer",
+          "score": 26.219523
+        },
+        {
+          "rank": 6,
+          "workId": "W005738",
+          "accession": "陕1005738",
+          "title": "white saucer",
+          "score": 26.21251
+        },
+        {
+          "rank": 7,
+          "workId": "W003933",
+          "accession": "沪1003933",
+          "title": "snow plate",
+          "score": 25.950605
+        },
+        {
+          "rank": 8,
+          "workId": "W005323",
+          "accession": "辽1005323",
+          "title": "white saucer",
+          "score": 25.674276
+        },
+        {
+          "rank": 9,
+          "workId": "W001353",
+          "accession": "沪1001353",
+          "title": "gold saucer",
+          "score": 25.463993
+        },
+        {
+          "rank": 10,
+          "workId": "W004689",
+          "accession": "沪1004689",
+          "title": "silver saucer",
+          "score": 25.269185
+        }
+      ]
+    },
+    {
+      "id": "intro-1201-fr",
+      "label": "六十词介绍 fr: W001201",
+      "mode": "single",
+      "lang": "fr",
+      "text": "neige les terre_cuite en soucoupe objet bambou dans doré carré conservé Tang la présentation soucoupe état fissure et terre_cuite un neige plutôt Musée_de_Shanghai le bambou des doré intact uniforme et carré un Tang époque état état ligne précis plutôt régulier objet décor essentiellement précis objet réserve objet plutôt conservé ensemble plutôt régulier écrin surface ligne enregistré ensemble état acquis soucoupe-bambou",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W001201",
+          "accession": "沪1001201",
+          "title": "soucoupe neige",
+          "score": 47.968832
+        },
+        {
+          "rank": 2,
+          "workId": "W004689",
+          "accession": "沪1004689",
+          "title": "soucoupe argenté",
+          "score": 31.814643
+        },
+        {
+          "rank": 3,
+          "workId": "W001353",
+          "accession": "沪1001353",
+          "title": "soucoupe doré",
+          "score": 29.940964
+        },
+        {
+          "rank": 4,
+          "workId": "W004422",
+          "accession": "陕1004422",
+          "title": "soucoupe neige",
+          "score": 28.563038
+        },
+        {
+          "rank": 5,
+          "workId": "W005079",
+          "accession": "辽1005079",
+          "title": "vase neige",
+          "score": 28.084795
+        },
+        {
+          "rank": 6,
+          "workId": "W001441",
+          "accession": "沪1001441",
+          "title": "bracelet neige",
+          "score": 27.834061
+        },
+        {
+          "rank": 7,
+          "workId": "W000520",
+          "accession": "故1000520",
+          "title": "soucoupe noir",
+          "score": 26.728673
+        },
+        {
+          "rank": 8,
+          "workId": "W003409",
+          "accession": "沪1003409",
+          "title": "soucoupe neige",
+          "score": 26.67643
+        },
+        {
+          "rank": 9,
+          "workId": "W001805",
+          "accession": "沪1001805",
+          "title": "soucoupe neige",
+          "score": 26.656077
+        },
+        {
+          "rank": 10,
+          "workId": "W003933",
+          "accession": "沪1003933",
+          "title": "assiette neige",
+          "score": 26.634617
+        }
+      ]
+    },
+    {
+      "id": "intro-1201-de",
+      "label": "六十词介绍 de: W001201",
+      "mode": "single",
+      "lang": "de",
+      "text": "Schnee das Steingut Untersetzer Objekt Bambus im vergoldet quadratisch erhalten Tang der Ausstellung Untersetzer Zustand Eisriss mit Steingut Schnee ziemlich Shanghai-Museum auf Bambus des vergoldet intakt gleichmäßig und quadratisch Tang Epoche Objekt erworben Archiv Herkunft Herkunft fein Ausführung regelmäßig Beschreibung überwiegend Linie fein Zustand Beschreibung Gewicht gleichmäßig Depot intakt registriert Oberfläche Epoche Form ziemlich gleichmäßig gleichmäßig Herkunft klar überwiegend BambusUntersetzer",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W001201",
+          "accession": "沪1001201",
+          "title": "Schnee Untersetzer",
+          "score": 54.530178
+        },
+        {
+          "rank": 2,
+          "workId": "W001353",
+          "accession": "沪1001353",
+          "title": "golden Untersetzer",
+          "score": 36.578943
+        },
+        {
+          "rank": 3,
+          "workId": "W004689",
+          "accession": "沪1004689",
+          "title": "silbern Untersetzer",
+          "score": 35.174251
+        },
+        {
+          "rank": 4,
+          "workId": "W005701",
+          "accession": "沪1005701",
+          "title": "Schnee Untersetzer",
+          "score": 33.523281
+        },
+        {
+          "rank": 5,
+          "workId": "W001395",
+          "accession": "辽1001395",
+          "title": "seladon Untersetzer",
+          "score": 31.324116
+        },
+        {
+          "rank": 6,
+          "workId": "W005323",
+          "accession": "辽1005323",
+          "title": "weiß Untersetzer",
+          "score": 30.71622
+        },
+        {
+          "rank": 7,
+          "workId": "W004839",
+          "accession": "辽1004839",
+          "title": "Schnee Untersetzer",
+          "score": 30.708163
+        },
+        {
+          "rank": 8,
+          "workId": "W001331",
+          "accession": "辽1001331",
+          "title": "Schnee Untersetzer",
+          "score": 28.807272
+        },
+        {
+          "rank": 9,
+          "workId": "W001805",
+          "accession": "沪1001805",
+          "title": "Schnee Untersetzer",
+          "score": 27.840682
+        },
+        {
+          "rank": 10,
+          "workId": "W003933",
+          "accession": "沪1003933",
+          "title": "Schnee Teller",
+          "score": 27.805647
+        }
+      ]
+    },
+    {
+      "id": "intro-1201-ja",
+      "label": "六十词介绍 ja: W001201",
+      "mode": "single",
+      "lang": "ja",
+      "text": "雪 が 陶 盃 資料 竹 も 金描 方 保存 唐 の 陳列 盃 状態 氷裂 で 陶 雪 やや 上海博物館 は 竹 金描 完好 均一 を 方 唐 年代 状 態 資 料 重 量 造 形 全 体 保 存 重 量 記 録 状 態 年 代 収 蔵 保 存 資 料 均 一 明 竹盃",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W001201",
+          "accession": "沪1001201",
+          "title": "雪盃",
+          "score": 76.406186
+        },
+        {
+          "rank": 2,
+          "workId": "W005701",
+          "accession": "沪1005701",
+          "title": "雪盃",
+          "score": 46.486218
+        },
+        {
+          "rank": 3,
+          "workId": "W001353",
+          "accession": "沪1001353",
+          "title": "金盃",
+          "score": 46.183199
+        },
+        {
+          "rank": 4,
+          "workId": "W004689",
+          "accession": "沪1004689",
+          "title": "銀盃",
+          "score": 43.412676
+        },
+        {
+          "rank": 5,
+          "workId": "W001441",
+          "accession": "沪1001441",
+          "title": "雪釧",
+          "score": 42.228534
+        },
+        {
+          "rank": 6,
+          "workId": "W003361",
+          "accession": "沪1003361",
+          "title": "雪瓶",
+          "score": 37.413101
+        },
+        {
+          "rank": 7,
+          "workId": "W005161",
+          "accession": "沪1005161",
+          "title": "銀鼎",
+          "score": 37.202578
+        },
+        {
+          "rank": 8,
+          "workId": "W003481",
+          "accession": "沪1003481",
+          "title": "白塔",
+          "score": 36.985237
+        },
+        {
+          "rank": 9,
+          "workId": "W001331",
+          "accession": "辽1001331",
+          "title": "雪盃",
+          "score": 36.225693
+        },
+        {
+          "rank": 10,
+          "workId": "W003933",
+          "accession": "沪1003933",
+          "title": "雪皿",
+          "score": 36.00398
+        }
+      ]
+    },
+    {
+      "id": "intro-2048-zh",
+      "label": "六十词介绍 zh: W002048",
+      "mode": "single",
+      "lang": "zh",
+      "text": "霜 有 瓷 案 藏品 兰 与 绘 长 保存 清 件 陈设 的 案 状态 气泡 为 瓷 此 霜 较为 故宫博物院 件 兰 绘 完好 尺寸 的 长 之 清 基本 保 存 保 存 尺 寸 状 态 藏 品 较 为 保 存 清 晰 较 为 囊 匣 藏 品 状 态 年 代 兰案",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W002048",
+          "accession": "故1002048",
+          "title": "霜案",
+          "score": 74.973894
+        },
+        {
+          "rank": 2,
+          "workId": "W002228",
+          "accession": "故1002228",
+          "title": "赤盾",
+          "score": 40.398996
+        },
+        {
+          "rank": 3,
+          "workId": "W005228",
+          "accession": "故1005228",
+          "title": "雪胄",
+          "score": 36.856927
+        },
+        {
+          "rank": 4,
+          "workId": "W004508",
+          "accession": "故1004508",
+          "title": "朱笙",
+          "score": 36.657184
+        },
+        {
+          "rank": 5,
+          "workId": "W000136",
+          "accession": "故1000136",
+          "title": "彩龛",
+          "score": 36.304894
+        },
+        {
+          "rank": 6,
+          "workId": "W004048",
+          "accession": "故1004048",
+          "title": "彩鼓",
+          "score": 36.249643
+        },
+        {
+          "rank": 7,
+          "workId": "W002492",
+          "accession": "故1002492",
+          "title": "银盉",
+          "score": 35.403395
+        },
+        {
+          "rank": 8,
+          "workId": "W000068",
+          "accession": "故1000068",
+          "title": "雪砚",
+          "score": 35.277832
+        },
+        {
+          "rank": 9,
+          "workId": "W001988",
+          "accession": "故1001988",
+          "title": "霜盉",
+          "score": 35.128263
+        },
+        {
+          "rank": 10,
+          "workId": "W000908",
+          "accession": "故1000908",
+          "title": "露鬲",
+          "score": 34.637677
+        }
+      ]
+    },
+    {
+      "id": "intro-2048-en",
+      "label": "六十词介绍 en: W002048",
+      "mode": "single",
+      "lang": "en",
+      "text": "frost in porcelain table object orchid and painted long preserved Qing a display table condition bubbles the porcelain is frost rather Palace_Museum from orchid by painted intact dimensions the long is Qing mainly registered acquired surface workmanship fluent weight dimensions archive object workmanship form decoration object condition intact rather line form registered even overall record integrity record registered storehouse orchid-table",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W002048",
+          "accession": "故1002048",
+          "title": "frost table",
+          "score": 56.033252
+        },
+        {
+          "rank": 2,
+          "workId": "W005946",
+          "accession": "陕1005946",
+          "title": "frost chest",
+          "score": 26.70748
+        },
+        {
+          "rank": 3,
+          "workId": "W000943",
+          "accession": "辽1000943",
+          "title": "indigo table",
+          "score": 26.706213
+        },
+        {
+          "rank": 4,
+          "workId": "W005388",
+          "accession": "故1005388",
+          "title": "frost pendant",
+          "score": 25.939277
+        },
+        {
+          "rank": 5,
+          "workId": "W000337",
+          "accession": "沪1000337",
+          "title": "white table",
+          "score": 25.153607
+        },
+        {
+          "rank": 6,
+          "workId": "W004785",
+          "accession": "沪1004785",
+          "title": "crimson table",
+          "score": 24.913894
+        },
+        {
+          "rank": 7,
+          "workId": "W002041",
+          "accession": "沪1002041",
+          "title": "frost table",
+          "score": 24.655906
+        },
+        {
+          "rank": 8,
+          "workId": "W001686",
+          "accession": "陕1001686",
+          "title": "jade table",
+          "score": 24.456482
+        },
+        {
+          "rank": 9,
+          "workId": "W000777",
+          "accession": "沪1000777",
+          "title": "frost cup",
+          "score": 24.322354
+        },
+        {
+          "rank": 10,
+          "workId": "W004681",
+          "accession": "沪1004681",
+          "title": "frost jar",
+          "score": 24.287591
+        }
+      ]
+    },
+    {
+      "id": "intro-2048-fr",
+      "label": "六十词介绍 fr: W002048",
+      "mode": "single",
+      "lang": "fr",
+      "text": "givre sur porcelaine table objet orchidée les peint long conservé Qing en présentation le table état bulles la porcelaine et givre plutôt Musée_du_Palais en orchidée peint intact dimensions le long des Qing essentiellement état essentiellement objet net provenance décor décor objet conservé intact état époque ancienne_collection objet objet ligne objet ligne dimensions objet état régulier registre objet poids objet table-orchidée",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W002048",
+          "accession": "故1002048",
+          "title": "table givre",
+          "score": 52.188188
+        },
+        {
+          "rank": 2,
+          "workId": "W001484",
+          "accession": "故1001484",
+          "title": "table bronze",
+          "score": 26.540198
+        },
+        {
+          "rank": 3,
+          "workId": "W004162",
+          "accession": "陕1004162",
+          "title": "table noir",
+          "score": 25.887965
+        },
+        {
+          "rank": 4,
+          "workId": "W005388",
+          "accession": "故1005388",
+          "title": "pendentif givre",
+          "score": 25.686994
+        },
+        {
+          "rank": 5,
+          "workId": "W000777",
+          "accession": "沪1000777",
+          "title": "tasse givre",
+          "score": 24.773574
+        },
+        {
+          "rank": 6,
+          "workId": "W001245",
+          "accession": "沪1001245",
+          "title": "casque givre",
+          "score": 24.487793
+        },
+        {
+          "rank": 7,
+          "workId": "W002041",
+          "accession": "沪1002041",
+          "title": "table givre",
+          "score": 24.452289
+        },
+        {
+          "rank": 8,
+          "workId": "W003373",
+          "accession": "沪1003373",
+          "title": "table uni",
+          "score": 23.863977
+        },
+        {
+          "rank": 9,
+          "workId": "W002892",
+          "accession": "故1002892",
+          "title": "table rosé",
+          "score": 23.812895
+        },
+        {
+          "rank": 10,
+          "workId": "W004389",
+          "accession": "沪1004389",
+          "title": "table neige",
+          "score": 23.616775
+        }
+      ]
+    },
+    {
+      "id": "intro-2048-de",
+      "label": "六十词介绍 de: W002048",
+      "mode": "single",
+      "lang": "de",
+      "text": "Frost eine Porzellan das Tisch Objekt Orchidee des bemalt ein lang erhalten Qing eine Ausstellung das Tisch Zustand Blasen des Porzellan Frost ziemlich Palastmuseum ein Orchidee die bemalt intakt Maße das lang Qing überwiegend Kassette erhalten intakt gleichmäßig Epoche überwiegend Gewicht Objekt Objekt insgesamt registriert Oberfläche Archiv Zustand überwiegend ziemlich Objekt bestimmt Objekt erhalten Objekt ziemlich überwiegend erhalten Zustand OrchideeTisch",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W002048",
+          "accession": "故1002048",
+          "title": "Frost Tisch",
+          "score": 55.717764
+        },
+        {
+          "rank": 2,
+          "workId": "W004162",
+          "accession": "陕1004162",
+          "title": "schwarz Tisch",
+          "score": 28.475244
+        },
+        {
+          "rank": 3,
+          "workId": "W003117",
+          "accession": "沪1003117",
+          "title": "rosig Tisch",
+          "score": 28.263188
+        },
+        {
+          "rank": 4,
+          "workId": "W003373",
+          "accession": "沪1003373",
+          "title": "schlicht Tisch",
+          "score": 24.25186
+        },
+        {
+          "rank": 5,
+          "workId": "W005607",
+          "accession": "辽1005607",
+          "title": "Frost Pagode",
+          "score": 23.780133
+        },
+        {
+          "rank": 6,
+          "workId": "W000777",
+          "accession": "沪1000777",
+          "title": "Frost Becher",
+          "score": 23.372919
+        },
+        {
+          "rank": 7,
+          "workId": "W001712",
+          "accession": "故1001712",
+          "title": "Frost Krug",
+          "score": 22.608225
+        },
+        {
+          "rank": 8,
+          "workId": "W002565",
+          "accession": "沪1002565",
+          "title": "Frost Röhre",
+          "score": 22.574847
+        },
+        {
+          "rank": 9,
+          "workId": "W003054",
+          "accession": "陕1003054",
+          "title": "dunkel Tisch",
+          "score": 22.366783
+        },
+        {
+          "rank": 10,
+          "workId": "W002568",
+          "accession": "故1002568",
+          "title": "gelb Tisch",
+          "score": 22.181867
+        }
+      ]
+    },
+    {
+      "id": "intro-2048-ja",
+      "label": "六十词介绍 ja: W002048",
+      "mode": "single",
+      "lang": "ja",
+      "text": "霜 件 磁 案 資料 蘭 が 描 長 保存 清 も 陳列 案 状態 気泡 の 磁 霜 やや 故宮博物院 で 蘭 は 描 完好 寸法 より 長 に 清 ほぼ 技 法 や や 線 文 様 保 存 造 形 収 蔵 色 合 い 精 巧 来 歴 造 形 保 存 旧 蔵 文 蘭案",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W002048",
+          "accession": "故1002048",
+          "title": "霜案",
+          "score": 93.345757
+        },
+        {
+          "rank": 2,
+          "workId": "W002228",
+          "accession": "故1002228",
+          "title": "赤盾",
+          "score": 40.590064
+        },
+        {
+          "rank": 3,
+          "workId": "W001632",
+          "accession": "故1001632",
+          "title": "紫戈",
+          "score": 40.552728
+        },
+        {
+          "rank": 4,
+          "workId": "W005228",
+          "accession": "故1005228",
+          "title": "雪冑",
+          "score": 40.481619
+        },
+        {
+          "rank": 5,
+          "workId": "W004162",
+          "accession": "陕1004162",
+          "title": "黒案",
+          "score": 40.146295
+        },
+        {
+          "rank": 6,
+          "workId": "W001484",
+          "accession": "故1001484",
+          "title": "銅案",
+          "score": 39.236256
+        },
+        {
+          "rank": 7,
+          "workId": "W001988",
+          "accession": "故1001988",
+          "title": "霜盉",
+          "score": 38.76177
+        },
+        {
+          "rank": 8,
+          "workId": "W002568",
+          "accession": "故1002568",
+          "title": "黄案",
+          "score": 38.590497
+        },
+        {
+          "rank": 9,
+          "workId": "W000068",
+          "accession": "故1000068",
+          "title": "雪硯",
+          "score": 38.500788
+        },
+        {
+          "rank": 10,
+          "workId": "W004508",
+          "accession": "故1004508",
+          "title": "朱笙",
+          "score": 38.153685
+        }
+      ]
+    },
+    {
+      "id": "intro-4567-zh",
+      "label": "六十词介绍 zh: W004567",
+      "mode": "single",
+      "lang": "zh",
+      "text": "雪 器 玉 为 钗 藏品 凤 与 模印 件 扁 保存 战国 器 祭祀 为 钗 状态 开片 与 玉 件 雪 较为 辽宁省博物馆 器 凤 模印 完好 旧藏 为 扁 战国 档案 流 畅 尺 寸 明 确 色 泽 保 存 记 录 档 案 完 残 档 案 线 条 囊 匣 精 细 色 凤钗",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W004567",
+          "accession": "辽1004567",
+          "title": "雪钗",
+          "score": 102.617124
+        },
+        {
+          "rank": 2,
+          "workId": "W001935",
+          "accession": "辽1001935",
+          "title": "雪钗",
+          "score": 51.601481
+        },
+        {
+          "rank": 3,
+          "workId": "W004777",
+          "accession": "沪1004777",
+          "title": "赤印",
+          "score": 49.593782
+        },
+        {
+          "rank": 4,
+          "workId": "W001999",
+          "accession": "辽1001999",
+          "title": "银钗",
+          "score": 46.698868
+        },
+        {
+          "rank": 5,
+          "workId": "W002691",
+          "accession": "辽1002691",
+          "title": "雪印",
+          "score": 45.802025
+        },
+        {
+          "rank": 6,
+          "workId": "W004471",
+          "accession": "辽1004471",
+          "title": "雪钗",
+          "score": 45.368725
+        },
+        {
+          "rank": 7,
+          "workId": "W005375",
+          "accession": "辽1005375",
+          "title": "绛笙",
+          "score": 45.206718
+        },
+        {
+          "rank": 8,
+          "workId": "W002464",
+          "accession": "故1002464",
+          "title": "雪塔",
+          "score": 44.499248
+        },
+        {
+          "rank": 9,
+          "workId": "W003031",
+          "accession": "辽1003031",
+          "title": "墨壶",
+          "score": 43.444156
+        },
+        {
+          "rank": 10,
+          "workId": "W000847",
+          "accession": "辽1000847",
+          "title": "霞环",
+          "score": 43.400104
+        }
+      ]
+    },
+    {
+      "id": "intro-4567-en",
+      "label": "六十词介绍 en: W004567",
+      "mode": "single",
+      "lang": "en",
+      "text": "snow an jade hairpin object phoenix of moulded flattened preserved Warring_States from ritual hairpin condition crazing by jade this snow rather Liaoning_Provincial_Museum is phoenix on moulded intact old_collection by flattened this Warring_States archive regular regular mainly regular object intact object storehouse record rather overall old_collection mainly preserved overall preserved object condition fluent box form provenance object decoration object integrity phoenix-hairpin",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W004567",
+          "accession": "辽1004567",
+          "title": "snow hairpin",
+          "score": 52.275567
+        },
+        {
+          "rank": 2,
+          "workId": "W001651",
+          "accession": "辽1001651",
+          "title": "plain chest",
+          "score": 32.221325
+        },
+        {
+          "rank": 3,
+          "workId": "W001935",
+          "accession": "辽1001935",
+          "title": "snow hairpin",
+          "score": 29.064418
+        },
+        {
+          "rank": 4,
+          "workId": "W003560",
+          "accession": "故1003560",
+          "title": "azure hairpin",
+          "score": 27.910809
+        },
+        {
+          "rank": 5,
+          "workId": "W004471",
+          "accession": "辽1004471",
+          "title": "snow hairpin",
+          "score": 27.904712
+        },
+        {
+          "rank": 6,
+          "workId": "W004787",
+          "accession": "辽1004787",
+          "title": "snow hairpin",
+          "score": 27.107099
+        },
+        {
+          "rank": 7,
+          "workId": "W001583",
+          "accession": "辽1001583",
+          "title": "snow hairpin",
+          "score": 27.057672
+        },
+        {
+          "rank": 8,
+          "workId": "W005858",
+          "accession": "陕1005858",
+          "title": "snow hairpin",
+          "score": 26.972128
+        },
+        {
+          "rank": 9,
+          "workId": "W002729",
+          "accession": "沪1002729",
+          "title": "jade flute",
+          "score": 26.693212
+        },
+        {
+          "rank": 10,
+          "workId": "W004804",
+          "accession": "故1004804",
+          "title": "snow hairpin",
+          "score": 26.688189
+        }
+      ]
+    },
+    {
+      "id": "intro-4567-fr",
+      "label": "六十词介绍 fr: W004567",
+      "mode": "single",
+      "lang": "fr",
+      "text": "neige dans jade la épingle_à_cheveux objet phénix les moulé aplati conservé Royaumes_combattants en rituel le épingle_à_cheveux état craquelure la jade et neige plutôt Musée_provincial_du_Liaoning en phénix le moulé intact ancienne_collection la aplati Royaumes_combattants archive plutôt provenance surface ancienne_collection intégrité enregistré ensemble régulier forme intact objet objet exécution plutôt couleur précis registre net conservé objet objet forme registre objet ligne épingle-à-cheveux-phénix",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W004567",
+          "accession": "辽1004567",
+          "title": "épingle-à-cheveux neige",
+          "score": 63.901721
+        },
+        {
+          "rank": 2,
+          "workId": "W003560",
+          "accession": "故1003560",
+          "title": "épingle-à-cheveux azur",
+          "score": 42.971845
+        },
+        {
+          "rank": 3,
+          "workId": "W004471",
+          "accession": "辽1004471",
+          "title": "épingle-à-cheveux neige",
+          "score": 42.946542
+        },
+        {
+          "rank": 4,
+          "workId": "W001935",
+          "accession": "辽1001935",
+          "title": "épingle-à-cheveux neige",
+          "score": 42.042257
+        },
+        {
+          "rank": 5,
+          "workId": "W001999",
+          "accession": "辽1001999",
+          "title": "épingle-à-cheveux argenté",
+          "score": 41.495008
+        },
+        {
+          "rank": 6,
+          "workId": "W003193",
+          "accession": "沪1003193",
+          "title": "épingle-à-cheveux neige",
+          "score": 39.810485
+        },
+        {
+          "rank": 7,
+          "workId": "W004787",
+          "accession": "辽1004787",
+          "title": "épingle-à-cheveux neige",
+          "score": 39.359078
+        },
+        {
+          "rank": 8,
+          "workId": "W003163",
+          "accession": "辽1003163",
+          "title": "épingle-à-cheveux sombre",
+          "score": 39.274404
+        },
+        {
+          "rank": 9,
+          "workId": "W005747",
+          "accession": "辽1005747",
+          "title": "épingle-à-cheveux neige",
+          "score": 39.251425
+        },
+        {
+          "rank": 10,
+          "workId": "W002914",
+          "accession": "陕1002914",
+          "title": "épingle-à-cheveux neige",
+          "score": 38.381184
+        }
+      ]
+    },
+    {
+      "id": "intro-4567-de",
+      "label": "六十词介绍 de: W004567",
+      "mode": "single",
+      "lang": "de",
+      "text": "Schnee ein Jade Haarnadel Objekt Phönix die geformt flach erhalten Streitende_Reiche von Ritual aus Haarnadel Zustand Craquelé der Jade mit Schnee ziemlich Provinzmuseum_Liaoning von Phönix aus geformt intakt Altbestand der flach mit Streitende_Reiche Archiv Linie Oberfläche klar erhalten Kassette erhalten Ausführung Gewicht fein erhalten erhalten bestimmt Herkunft Linie Form Beschreibung gleichmäßig klar Aufzeichnung Maße Kassette Herkunft fein klar Objekt PhönixHaarnadel",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W004567",
+          "accession": "辽1004567",
+          "title": "Schnee Haarnadel",
+          "score": 60.484662
+        },
+        {
+          "rank": 2,
+          "workId": "W004471",
+          "accession": "辽1004471",
+          "title": "Schnee Haarnadel",
+          "score": 37.587756
+        },
+        {
+          "rank": 3,
+          "workId": "W003560",
+          "accession": "故1003560",
+          "title": "azurblau Haarnadel",
+          "score": 35.095132
+        },
+        {
+          "rank": 4,
+          "workId": "W001328",
+          "accession": "故1001328",
+          "title": "Schnee Haarnadel",
+          "score": 34.083939
+        },
+        {
+          "rank": 5,
+          "workId": "W005114",
+          "accession": "陕1005114",
+          "title": "Frost Haarnadel",
+          "score": 30.934723
+        },
+        {
+          "rank": 6,
+          "workId": "W001935",
+          "accession": "辽1001935",
+          "title": "Schnee Haarnadel",
+          "score": 30.86399
+        },
+        {
+          "rank": 7,
+          "workId": "W002174",
+          "accession": "陕1002174",
+          "title": "jadegrün Haarnadel",
+          "score": 30.211864
+        },
+        {
+          "rank": 8,
+          "workId": "W001651",
+          "accession": "辽1001651",
+          "title": "schlicht Truhe",
+          "score": 30.010809
+        },
+        {
+          "rank": 9,
+          "workId": "W001030",
+          "accession": "陕1001030",
+          "title": "golden Haarnadel",
+          "score": 29.918466
+        },
+        {
+          "rank": 10,
+          "workId": "W001802",
+          "accession": "陕1001802",
+          "title": "indigo Haarnadel",
+          "score": 28.985362
+        }
+      ]
+    },
+    {
+      "id": "intro-4567-ja",
+      "label": "六十词介绍 ja: W004567",
+      "mode": "single",
+      "lang": "ja",
+      "text": "雪 この 玉 は 釵 資料 鳳 が 型押 も 扁 保存 戦国 この 祭祀 は 釵 状態 開片 が 玉 雪 やや 遼寧省博物館 も 鳳 の 型押 完好 旧蔵 は 扁 戦国 記録 ほ ぼ 色 合 い 資 料 整 然 完 存 状 態 保 存 完 好 完 好 色 合 い 年 代 重 鳳釵",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W004567",
+          "accession": "辽1004567",
+          "title": "雪釵",
+          "score": 92.23235
+        },
+        {
+          "rank": 2,
+          "workId": "W001935",
+          "accession": "辽1001935",
+          "title": "雪釵",
+          "score": 50.088599
+        },
+        {
+          "rank": 3,
+          "workId": "W001999",
+          "accession": "辽1001999",
+          "title": "銀釵",
+          "score": 49.811858
+        },
+        {
+          "rank": 4,
+          "workId": "W004777",
+          "accession": "沪1004777",
+          "title": "赤印",
+          "score": 45.43222
+        },
+        {
+          "rank": 5,
+          "workId": "W005375",
+          "accession": "辽1005375",
+          "title": "緋笙",
+          "score": 43.302345
+        },
+        {
+          "rank": 6,
+          "workId": "W003031",
+          "accession": "辽1003031",
+          "title": "墨壺",
+          "score": 42.873907
+        },
+        {
+          "rank": 7,
+          "workId": "W002971",
+          "accession": "辽1002971",
+          "title": "蒼洗",
+          "score": 42.784502
+        },
+        {
+          "rank": 8,
+          "workId": "W004471",
+          "accession": "辽1004471",
+          "title": "雪釵",
+          "score": 42.443411
+        },
+        {
+          "rank": 9,
+          "workId": "W003711",
+          "accession": "辽1003711",
+          "title": "緋杯",
+          "score": 41.805486
+        },
+        {
+          "rank": 10,
+          "workId": "W005527",
+          "accession": "辽1005527",
+          "title": "赤笙",
+          "score": 41.629703
+        }
+      ]
+    },
+    {
+      "id": "intro-5900-zh",
+      "label": "六十词介绍 zh: W005900",
+      "mode": "single",
+      "lang": "zh",
+      "text": "黑 有 青铜 盘 藏品 缠枝 与 刻 方 保存 唐 件 乐器 的 盘 状态 磕缺 为 青铜 黑 较为 故宫博物院 此 缠枝 并 刻 完好 入藏 的 方 之 唐 精细 纹 饰 规 整 均 匀 流 畅 藏 品 藏 品 表 面 通 体 保 存 基 本 入 藏 状 态 年 代 缠枝盘",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W005900",
+          "accession": "故1005900",
+          "title": "黑盘",
+          "score": 104.332959
+        },
+        {
+          "rank": 2,
+          "workId": "W003072",
+          "accession": "故1003072",
+          "title": "黑俑",
+          "score": 61.725769
+        },
+        {
+          "rank": 3,
+          "workId": "W004964",
+          "accession": "故1004964",
+          "title": "青镜",
+          "score": 58.95236
+        },
+        {
+          "rank": 4,
+          "workId": "W000480",
+          "accession": "故1000480",
+          "title": "雪砚",
+          "score": 47.729239
+        },
+        {
+          "rank": 5,
+          "workId": "W000360",
+          "accession": "故1000360",
+          "title": "翠箫",
+          "score": 47.531045
+        },
+        {
+          "rank": 6,
+          "workId": "W005012",
+          "accession": "故1005012",
+          "title": "黑鼎",
+          "score": 46.858067
+        },
+        {
+          "rank": 7,
+          "workId": "W004580",
+          "accession": "故1004580",
+          "title": "雪碗",
+          "score": 46.443227
+        },
+        {
+          "rank": 8,
+          "workId": "W000276",
+          "accession": "故1000276",
+          "title": "银尊",
+          "score": 45.874671
+        },
+        {
+          "rank": 9,
+          "workId": "W004640",
+          "accession": "故1004640",
+          "title": "金俑",
+          "score": 45.383731
+        },
+        {
+          "rank": 10,
+          "workId": "W005720",
+          "accession": "故1005720",
+          "title": "青簋",
+          "score": 45.155282
+        }
+      ]
+    },
+    {
+      "id": "intro-5900-en",
+      "label": "六十词介绍 en: W005900",
+      "mode": "single",
+      "lang": "en",
+      "text": "black in bronze plate object scroll and carved square preserved Tang a instrument plate condition chip the bronze black rather Palace_Museum is scroll carved intact acquired on square with Tang fine object preserved colour old_collection acquired even object workmanship intact condition rather object dimensions provenance rather preserved clear form object record condition box form form integrity rather provenance surface scroll-plate",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W005900",
+          "accession": "故1005900",
+          "title": "black plate",
+          "score": 52.048696
+        },
+        {
+          "rank": 2,
+          "workId": "W003072",
+          "accession": "故1003072",
+          "title": "black figurine",
+          "score": 32.369744
+        },
+        {
+          "rank": 3,
+          "workId": "W002601",
+          "accession": "沪1002601",
+          "title": "snow plate",
+          "score": 27.673218
+        },
+        {
+          "rank": 4,
+          "workId": "W001644",
+          "accession": "故1001644",
+          "title": "black table",
+          "score": 24.606555
+        },
+        {
+          "rank": 5,
+          "workId": "W004964",
+          "accession": "故1004964",
+          "title": "azure mirror",
+          "score": 24.218727
+        },
+        {
+          "rank": 6,
+          "workId": "W003047",
+          "accession": "辽1003047",
+          "title": "black plate",
+          "score": 24.130776
+        },
+        {
+          "rank": 7,
+          "workId": "W000086",
+          "accession": "陕1000086",
+          "title": "black cauldron",
+          "score": 24.118348
+        },
+        {
+          "rank": 8,
+          "workId": "W005820",
+          "accession": "故1005820",
+          "title": "jade plate",
+          "score": 23.700086
+        },
+        {
+          "rank": 9,
+          "workId": "W003068",
+          "accession": "故1003068",
+          "title": "black censer",
+          "score": 23.636975
+        },
+        {
+          "rank": 10,
+          "workId": "W001707",
+          "accession": "辽1001707",
+          "title": "ink plate",
+          "score": 23.578015
+        }
+      ]
+    },
+    {
+      "id": "intro-5900-fr",
+      "label": "六十词介绍 fr: W005900",
+      "mode": "single",
+      "lang": "fr",
+      "text": "noir sur bronze assiette objet rinceau les gravé en carré conservé Tang dans instrument assiette état ébréchure la bronze et noir plutôt Musée_du_Palais en rinceau gravé intact acquis le carré des Tang fin objet précis état ancienne_collection enregistré intégrité description précis objet ancienne_collection conservé état net décor réserve poids objet intact objet intégrité ligne surface écrin conservé conservé objet assiette-rinceau",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W005900",
+          "accession": "故1005900",
+          "title": "assiette noir",
+          "score": 53.856057
+        },
+        {
+          "rank": 2,
+          "workId": "W003072",
+          "accession": "故1003072",
+          "title": "figurine noir",
+          "score": 32.465584
+        },
+        {
+          "rank": 3,
+          "workId": "W004964",
+          "accession": "故1004964",
+          "title": "miroir azur",
+          "score": 28.055218
+        },
+        {
+          "rank": 4,
+          "workId": "W002601",
+          "accession": "沪1002601",
+          "title": "assiette neige",
+          "score": 27.999847
+        },
+        {
+          "rank": 5,
+          "workId": "W001644",
+          "accession": "故1001644",
+          "title": "table noir",
+          "score": 27.590211
+        },
+        {
+          "rank": 6,
+          "workId": "W005233",
+          "accession": "沪1005233",
+          "title": "gobelet noir",
+          "score": 26.757491
+        },
+        {
+          "rank": 7,
+          "workId": "W005012",
+          "accession": "故1005012",
+          "title": "trépied noir",
+          "score": 26.286187
+        },
+        {
+          "rank": 8,
+          "workId": "W000960",
+          "accession": "故1000960",
+          "title": "assiette neige",
+          "score": 25.531073
+        },
+        {
+          "rank": 9,
+          "workId": "W000927",
+          "accession": "辽1000927",
+          "title": "vase noir",
+          "score": 25.290452
+        },
+        {
+          "rank": 10,
+          "workId": "W001514",
+          "accession": "陕1001514",
+          "title": "papier sombre",
+          "score": 24.389582
+        }
+      ]
+    },
+    {
+      "id": "intro-5900-de",
+      "label": "六十词介绍 de: W005900",
+      "mode": "single",
+      "lang": "de",
+      "text": "schwarz eine Bronze das Teller Objekt Ranke des graviert quadratisch erhalten Tang ein Instrument die Teller Zustand Scharte das Bronze schwarz ziemlich Palastmuseum im Ranke graviert intakt erworben der quadratisch Tang fein Objekt gleichmäßig ziemlich Ausführung ziemlich Objekt bestimmt erhalten Objekt ziemlich fließend erhalten Objekt ziemlich ziemlich fließend Zustand intakt klar Objekt regelmäßig Objekt Form Linie Objekt überwiegend Farbe RankeTeller",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W005900",
+          "accession": "故1005900",
+          "title": "schwarz Teller",
+          "score": 55.826073
+        },
+        {
+          "rank": 2,
+          "workId": "W004401",
+          "accession": "沪1004401",
+          "title": "azurblau Teller",
+          "score": 30.867039
+        },
+        {
+          "rank": 3,
+          "workId": "W003072",
+          "accession": "故1003072",
+          "title": "schwarz Figur",
+          "score": 29.943475
+        },
+        {
+          "rank": 4,
+          "workId": "W003068",
+          "accession": "故1003068",
+          "title": "schwarz Räuchergefäß",
+          "score": 25.793043
+        },
+        {
+          "rank": 5,
+          "workId": "W002601",
+          "accession": "沪1002601",
+          "title": "Schnee Teller",
+          "score": 25.760746
+        },
+        {
+          "rank": 6,
+          "workId": "W004964",
+          "accession": "故1004964",
+          "title": "azurblau Spiegel",
+          "score": 25.364023
+        },
+        {
+          "rank": 7,
+          "workId": "W005264",
+          "accession": "故1005264",
+          "title": "schlicht Teller",
+          "score": 25.047675
+        },
+        {
+          "rank": 8,
+          "workId": "W003933",
+          "accession": "沪1003933",
+          "title": "Schnee Teller",
+          "score": 23.677039
+        },
+        {
+          "rank": 9,
+          "workId": "W000480",
+          "accession": "故1000480",
+          "title": "Schnee Reibstein",
+          "score": 23.199096
+        },
+        {
+          "rank": 10,
+          "workId": "W000960",
+          "accession": "故1000960",
+          "title": "Schnee Teller",
+          "score": 23.002593
+        }
+      ]
+    },
+    {
+      "id": "intro-5900-ja",
+      "label": "六十词介绍 ja: W005900",
+      "mode": "single",
+      "lang": "ja",
+      "text": "黒 件 青銅 皿 資料 唐草 が 刻 も 方 保存 唐 この 楽器 は 皿 状態 欠け が 青銅 も 黒 やや 故宮博物院 この 唐草 刻 完好 収蔵 は 方 唐 精巧 技 法 保 存 年 代 技 法 均 一 記 載 記 録 資 料 文 様 流 暢 均 一 重 量 資 料 唐草皿",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W005900",
+          "accession": "故1005900",
+          "title": "黒皿",
+          "score": 101.349083
+        },
+        {
+          "rank": 2,
+          "workId": "W003072",
+          "accession": "故1003072",
+          "title": "黒俑",
+          "score": 54.423028
+        },
+        {
+          "rank": 3,
+          "workId": "W004401",
+          "accession": "沪1004401",
+          "title": "青皿",
+          "score": 50.45622
+        },
+        {
+          "rank": 4,
+          "workId": "W004952",
+          "accession": "故1004952",
+          "title": "雪鐘",
+          "score": 49.38242
+        },
+        {
+          "rank": 5,
+          "workId": "W004964",
+          "accession": "故1004964",
+          "title": "青鏡",
+          "score": 49.319118
+        },
+        {
+          "rank": 6,
+          "workId": "W005012",
+          "accession": "故1005012",
+          "title": "黒鼎",
+          "score": 49.00505
+        },
+        {
+          "rank": 7,
+          "workId": "W000276",
+          "accession": "故1000276",
+          "title": "銀尊",
+          "score": 46.24447
+        },
+        {
+          "rank": 8,
+          "workId": "W001988",
+          "accession": "故1001988",
+          "title": "霜盉",
+          "score": 44.892026
+        },
+        {
+          "rank": 9,
+          "workId": "W000320",
+          "accession": "故1000320",
+          "title": "黄笛",
+          "score": 44.362248
+        },
+        {
+          "rank": 10,
+          "workId": "W005780",
+          "accession": "故1005780",
+          "title": "青璧",
+          "score": 44.284524
+        }
+      ]
+    },
+    {
+      "id": "empty-title-0-fr",
+      "label": "空译名 fr: W000000",
+      "mode": "single",
+      "lang": "fr",
+      "text": "rosée la soie et armure objet poisson en gravé court conservé Shang le instrument armure état abrasion des soie avec rosée plutôt Musée_du_Palais un poisson du gravé intact état des court avec Shang surface objet conservé objet ensemble état conservé uniforme ligne décor plutôt ensemble décor fluide conservé réserve surface essentiellement archive archive objet essentiellement net réserve provenance forme armure-poisson",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W000000",
+          "accession": "故1000000",
+          "title": "",
+          "score": 52.48772
+        },
+        {
+          "rank": 2,
+          "workId": "W001920",
+          "accession": "故1001920",
+          "title": "armure rosée",
+          "score": 27.637791
+        },
+        {
+          "rank": 3,
+          "workId": "W005064",
+          "accession": "故1005064",
+          "title": "armure polychrome",
+          "score": 26.611045
+        },
+        {
+          "rank": 4,
+          "workId": "W000528",
+          "accession": "故1000528",
+          "title": "armure céladon",
+          "score": 23.709242
+        },
+        {
+          "rank": 5,
+          "workId": "W004434",
+          "accession": "陕1004434",
+          "title": "armure azur",
+          "score": 23.347333
+        },
+        {
+          "rank": 6,
+          "workId": "W003912",
+          "accession": "故1003912",
+          "title": "anneau bronze",
+          "score": 22.670883
+        },
+        {
+          "rank": 7,
+          "workId": "W000196",
+          "accession": "故1000196",
+          "title": "lampe rosée",
+          "score": 22.182803
+        },
+        {
+          "rank": 8,
+          "workId": "W004480",
+          "accession": "故1004480",
+          "title": "verseuse rouge",
+          "score": 22.165111
+        },
+        {
+          "rank": 9,
+          "workId": "W001446",
+          "accession": "陕1001446",
+          "title": "carillon doré",
+          "score": 22.075274
+        },
+        {
+          "rank": 10,
+          "workId": "W002652",
+          "accession": "故1002652",
+          "title": "armure azur",
+          "score": 21.633024
+        }
+      ]
+    },
+    {
+      "id": "empty-title-1000-de",
+      "label": "空译名 de: W001000",
+      "mode": "single",
+      "lang": "de",
+      "text": "rot mit Seide auf Haarnadel Objekt Pflaume aus bemalt sechseckig erhalten Streitende_Reiche und Instrument eine Haarnadel Zustand geklebt auf Seide rot ziemlich Palastmuseum des Pflaume bemalt intakt Linie ein sechseckig Streitende_Reiche Kassette Form Herkunft Zustand Objekt klar Kassette bestimmt regelmäßig Depot Objekt regelmäßig Ausführung Objekt Altbestand Farbe erworben regelmäßig Altbestand Farbe registriert Dekor Aufzeichnung klar ziemlich Objekt überwiegend klar PflaumeHaarnadel",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W001000",
+          "accession": "故1001000",
+          "title": "",
+          "score": 60.115717
+        },
+        {
+          "rank": 2,
+          "workId": "W000389",
+          "accession": "沪1000389",
+          "title": "rot Armband",
+          "score": 32.760457
+        },
+        {
+          "rank": 3,
+          "workId": "W001092",
+          "accession": "故1001092",
+          "title": "Schnee Haarnadel",
+          "score": 31.444027
+        },
+        {
+          "rank": 4,
+          "workId": "W003071",
+          "accession": "辽1003071",
+          "title": "silbern Haarnadel",
+          "score": 29.476848
+        },
+        {
+          "rank": 5,
+          "workId": "W001816",
+          "accession": "故1001816",
+          "title": "vielfarbig Haarnadel",
+          "score": 29.060226
+        },
+        {
+          "rank": 6,
+          "workId": "W001678",
+          "accession": "陕1001678",
+          "title": "azurblau Haarnadel",
+          "score": 28.676257
+        },
+        {
+          "rank": 7,
+          "workId": "W001472",
+          "accession": "故1001472",
+          "title": "rot Untersetzer",
+          "score": 28.606946
+        },
+        {
+          "rank": 8,
+          "workId": "W004836",
+          "accession": "故1004836",
+          "title": "indigo Haarnadel",
+          "score": 27.929256
+        },
+        {
+          "rank": 9,
+          "workId": "W003688",
+          "accession": "故1003688",
+          "title": "Schnee Haarnadel",
+          "score": 27.890172
+        },
+        {
+          "rank": 10,
+          "workId": "W002442",
+          "accession": "陕1002442",
+          "title": "azurblau Haarnadel",
+          "score": 27.739608
+        }
+      ]
+    },
+    {
+      "id": "empty-title-2000-en",
+      "label": "空译名 en: W002000",
+      "mode": "single",
+      "lang": "en",
+      "text": "ink in gold and plate object lotus with openwork round preserved Ming an dress of plate condition icecrackle and gold a ink rather Palace_Museum an lotus of openwork intact acquired and round Ming fine integrity object object colour form form dimensions decoration overall period object object form intact condition intact condition condition colour weight acquired condition rather colour surface lotus-plate",
+      "fieldLimit": 60,
+      "expected": [
+        {
+          "rank": 1,
+          "workId": "W002000",
+          "accession": "故1002000",
+          "title": "",
+          "score": 48.206232
+        },
+        {
+          "rank": 2,
+          "workId": "W003343",
+          "accession": "辽1003343",
+          "title": "gold plate",
+          "score": 27.158771
+        },
+        {
+          "rank": 3,
+          "workId": "W000792",
+          "accession": "故1000792",
+          "title": "gold plate",
+          "score": 26.41706
+        },
+        {
+          "rank": 4,
+          "workId": "W000610",
+          "accession": "陕1000610",
+          "title": "snow plate",
+          "score": 23.323949
+        },
+        {
+          "rank": 5,
+          "workId": "W005282",
+          "accession": "陕1005282",
+          "title": "ink goblet",
+          "score": 23.217884
+        },
+        {
+          "rank": 6,
+          "workId": "W001605",
+          "accession": "沪1001605",
+          "title": "ink screen",
+          "score": 22.020723
+        },
+        {
+          "rank": 7,
+          "workId": "W003761",
+          "accession": "沪1003761",
+          "title": "ink plate",
+          "score": 21.967333
+        },
+        {
+          "rank": 8,
+          "workId": "W001707",
+          "accession": "辽1001707",
+          "title": "ink plate",
+          "score": 21.948712
+        },
+        {
+          "rank": 9,
+          "workId": "W003166",
+          "accession": "陕1003166",
+          "title": "ink jar",
+          "score": 21.707429
+        },
+        {
+          "rank": 10,
+          "workId": "W003772",
+          "accession": "故1003772",
+          "title": "ink plate",
+          "score": 21.501795
+        }
+      ]
+    },
+    {
+      "id": "equal-full-zh",
+      "label": "等长小组 zh，恰好满组（含空译名与短名成员）",
+      "mode": "equal",
+      "lang": "zh",
+      "inputs": [
+        {
+          "id": "g0",
+          "text": "碧 的 银 龛 藏品 凤 之 绘 高 保存 战国 见 陈设 龛 状态 冰裂 和 银 碧 较为 辽宁省博物馆 器 凤 为 绘 完好 明确 与 高 件 战国 色泽 规 整 规 整 记 录 色 泽 状 态 登 记 纹 饰 纹 饰 描 述 描 述 纹 饰 保 存 规 整 规 凤龛"
+        },
+        {
+          "id": "g1",
+          "text": "雪 并 木 及 戟 藏品 菊 之 绘 扁 保存 周 见 礼器 和 戟 状态 修补 及 木 雪 较为 陕西历史博物馆 有 菊 绘 完好 通体 与 扁 件 周 均匀 囊 匣 较 为 描 述 通 体 完 好 来 源 完 好 流 畅 藏 品 来 源 通 体 来 源 藏 品 菊戟"
+        },
+        {
+          "id": "g2",
+          "text": ""
+        },
+        {
+          "id": "g3",
+          "text": "青 有 漆 与 灯 藏品 兰 和 镶嵌 器 高 保存 明 有 日用 灯 状态 锈蚀 与 漆 青 较为 故宫博物院 件 兰 的 镶嵌 完好 造型 为 高 明 规整 藏 品 保 存 较 为 藏 品 状 态 藏 品 明 确 档 案 藏 品 旧 藏 藏 品 记 录 色 泽 兰灯"
+        },
+        {
+          "id": "g4",
+          "text": "银 器 竹 罐 藏品 回纹 为 描金 此 短 保存 周 件 日用 的 罐 状态 沁色 为 竹 银 较为 辽宁省博物馆 此 回纹 描金 完好 囊匣 并 短 及 周 线条 入 藏 记 录 藏 品 完 好 库 房 较 为 工 艺 完 好 藏 品 来 源 尺 寸 保 存 表 面 回纹罐"
+        },
+        {
+          "id": "g5",
+          "text": "青环"
+        },
+        {
+          "id": "g6",
+          "text": "银 此 瓷 尊 藏品 凤 并 刺绣 六角 保存 战国 及 日用 有 尊 状态 锈蚀 见 瓷 和 银 较为 上海博物馆 及 凤 有 刺绣 完好 描述 见 六角 战国 纹饰 通 体 完 残 完 好 完 好 造 型 重 量 库 房 囊 匣 状 态 色 泽 重 量 规 整 记 录 凤尊"
+        },
+        {
+          "id": "g7",
+          "text": "紫 之 瓷 见 盂 藏品 回纹 并 刻 扁 保存 唐 及 祭祀 盂 状态 冰裂 有 瓷 紫 较为 故宫博物院 与 回纹 件 刻 完好 年代 器 扁 为 唐 清晰 档 案 描 述 藏 品 藏 品 状 态 完 好 状 态 藏 品 完 好 藏 品 造 型 清 晰 状 态 回纹盂"
+        }
+      ],
+      "expected": [
+        {
+          "id": "g0",
+          "lang": "zh",
+          "candidates": [
+            {
+              "rank": 1,
+              "workId": "W000011",
+              "accession": "辽1000011",
+              "title": "碧龛",
+              "score": 90.987915
+            },
+            {
+              "rank": 2,
+              "workId": "W001511",
+              "accession": "辽1001511",
+              "title": "白佩",
+              "score": 45.310077
+            },
+            {
+              "rank": 3,
+              "workId": "W005423",
+              "accession": "辽1005423",
+              "title": "碧杯",
+              "score": 42.57661
+            },
+            {
+              "rank": 4,
+              "workId": "W003971",
+              "accession": "辽1003971",
+              "title": "碧矛",
+              "score": 40.656254
+            },
+            {
+              "rank": 5,
+              "workId": "W001547",
+              "accession": "辽1001547",
+              "title": "铜盘",
+              "score": 39.937489
+            },
+            {
+              "rank": 6,
+              "workId": "W002005",
+              "accession": "沪1002005",
+              "title": "碧簋",
+              "score": 39.456244
+            },
+            {
+              "rank": 7,
+              "workId": "W002591",
+              "accession": "辽1002591",
+              "title": "青璧",
+              "score": 39.37139
+            },
+            {
+              "rank": 8,
+              "workId": "W002171",
+              "accession": "辽1002171",
+              "title": "雪杯",
+              "score": 38.932583
+            },
+            {
+              "rank": 9,
+              "workId": "W004367",
+              "accession": "辽1004367",
+              "title": "青笛",
+              "score": 38.691547
+            },
+            {
+              "rank": 10,
+              "workId": "W000251",
+              "accession": "辽1000251",
+              "title": "黑佩",
+              "score": 38.652246
+            }
+          ]
+        },
+        {
+          "id": "g1",
+          "lang": "zh",
+          "candidates": [
+            {
+              "rank": 1,
+              "workId": "W000742",
+              "accession": "陕1000742",
+              "title": "雪戟",
+              "score": 87.737682
+            },
+            {
+              "rank": 2,
+              "workId": "W002574",
+              "accession": "陕1002574",
+              "title": "雪戟",
+              "score": 43.454145
+            },
+            {
+              "rank": 3,
+              "workId": "W000782",
+              "accession": "陕1000782",
+              "title": "雪戟",
+              "score": 42.715362
+            },
+            {
+              "rank": 4,
+              "workId": "W001934",
+              "accession": "陕1001934",
+              "title": "雪杖",
+              "score": 42.319028
+            },
+            {
+              "rank": 5,
+              "workId": "W004642",
+              "accession": "陕1004642",
+              "title": "黑缶",
+              "score": 41.731655
+            },
+            {
+              "rank": 6,
+              "workId": "W005722",
+              "accession": "陕1005722",
+              "title": "云壶",
+              "score": 40.332004
+            },
+            {
+              "rank": 7,
+              "workId": "W004282",
+              "accession": "陕1004282",
+              "title": "铜案",
+              "score": 39.58739
+            },
+            {
+              "rank": 8,
+              "workId": "W004934",
+              "accession": "陕1004934",
+              "title": "赤戟",
+              "score": 39.337137
+            },
+            {
+              "rank": 9,
+              "workId": "W004552",
+              "accession": "故1004552",
+              "title": "雪洗",
+              "score": 39.256182
+            },
+            {
+              "rank": 10,
+              "workId": "W004402",
+              "accession": "陕1004402",
+              "title": "云墨",
+              "score": 39.232988
+            }
+          ]
+        },
+        {
+          "id": "g2",
+          "lang": "zh",
+          "candidates": []
+        },
+        {
+          "id": "g3",
+          "lang": "zh",
+          "candidates": [
+            {
+              "rank": 1,
+              "workId": "W002204",
+              "accession": "故1002204",
+              "title": "青灯",
+              "score": 85.427396
+            },
+            {
+              "rank": 2,
+              "workId": "W004004",
+              "accession": "故1004004",
+              "title": "赤笔",
+              "score": 45.164127
+            },
+            {
+              "rank": 3,
+              "workId": "W005340",
+              "accession": "故1005340",
+              "title": "露灯",
+              "score": 44.285974
+            },
+            {
+              "rank": 4,
+              "workId": "W004784",
+              "accession": "故1004784",
+              "title": "青簪",
+              "score": 43.554741
+            },
+            {
+              "rank": 5,
+              "workId": "W000784",
+              "accession": "故1000784",
+              "title": "云屏",
+              "score": 41.921473
+            },
+            {
+              "rank": 6,
+              "workId": "W003044",
+              "accession": "故1003044",
+              "title": "黄甲",
+              "score": 40.846062
+            },
+            {
+              "rank": 7,
+              "workId": "W000704",
+              "accession": "故1000704",
+              "title": "青冠",
+              "score": 40.722312
+            },
+            {
+              "rank": 8,
+              "workId": "W005832",
+              "accession": "故1005832",
+              "title": "雪佛",
+              "score": 40.452917
+            },
+            {
+              "rank": 9,
+              "workId": "W004604",
+              "accession": "故1004604",
+              "title": "雪簋",
+              "score": 39.718787
+            },
+            {
+              "rank": 10,
+              "workId": "W003764",
+              "accession": "故1003764",
+              "title": "白钟",
+              "score": 39.49688
+            }
+          ]
+        },
+        {
+          "id": "g4",
+          "lang": "zh",
+          "candidates": [
+            {
+              "rank": 1,
+              "workId": "W002935",
+              "accession": "辽1002935",
+              "title": "银罐",
+              "score": 96.140402
+            },
+            {
+              "rank": 2,
+              "workId": "W000035",
+              "accession": "辽1000035",
+              "title": "紫灯",
+              "score": 43.697167
+            },
+            {
+              "rank": 3,
+              "workId": "W000635",
+              "accession": "辽1000635",
+              "title": "黑钗",
+              "score": 43.618498
+            },
+            {
+              "rank": 4,
+              "workId": "W004795",
+              "accession": "辽1004795",
+              "title": "霜砚",
+              "score": 43.041566
+            },
+            {
+              "rank": 5,
+              "workId": "W002283",
+              "accession": "辽1002283",
+              "title": "云钗",
+              "score": 42.201396
+            },
+            {
+              "rank": 6,
+              "workId": "W004399",
+              "accession": "辽1004399",
+              "title": "雪符",
+              "score": 42.056436
+            },
+            {
+              "rank": 7,
+              "workId": "W002011",
+              "accession": "辽1002011",
+              "title": "云磬",
+              "score": 42.051913
+            },
+            {
+              "rank": 8,
+              "workId": "W002779",
+              "accession": "辽1002779",
+              "title": "白盉",
+              "score": 42.023979
+            },
+            {
+              "rank": 9,
+              "workId": "W004930",
+              "accession": "陕1004930",
+              "title": "紫佩",
+              "score": 41.829028
+            },
+            {
+              "rank": 10,
+              "workId": "W002969",
+              "accession": "沪1002969",
+              "title": "银瓶",
+              "score": 41.496159
+            }
+          ]
+        },
+        {
+          "id": "g5",
+          "lang": "zh",
+          "candidates": [
+            {
+              "rank": 1,
+              "workId": "W000200",
+              "accession": "故1000200",
+              "title": "青环",
+              "score": 27.380561
+            },
+            {
+              "rank": 2,
+              "workId": "W002008",
+              "accession": "故1002008",
+              "title": "青环",
+              "score": 27.380561
+            },
+            {
+              "rank": 3,
+              "workId": "W003018",
+              "accession": "陕1003018",
+              "title": "青环",
+              "score": 27.380561
+            },
+            {
+              "rank": 4,
+              "workId": "W004310",
+              "accession": "陕1004310",
+              "title": "青环",
+              "score": 27.380561
+            },
+            {
+              "rank": 5,
+              "workId": "W000947",
+              "accession": "辽1000947",
+              "title": "青环",
+              "score": 27.321146
+            },
+            {
+              "rank": 6,
+              "workId": "W004659",
+              "accession": "辽1004659",
+              "title": "青环",
+              "score": 27.321146
+            },
+            {
+              "rank": 7,
+              "workId": "W004469",
+              "accession": "沪1004469",
+              "title": "青环",
+              "score": 27.26206
+            },
+            {
+              "rank": 8,
+              "workId": "W004529",
+              "accession": "沪1004529",
+              "title": "青环",
+              "score": 27.086741
+            },
+            {
+              "rank": 9,
+              "workId": "W005218",
+              "accession": "陕1005218",
+              "title": "青环",
+              "score": 26.971454
+            },
+            {
+              "rank": 10,
+              "workId": "W005176",
+              "accession": "故1005176",
+              "title": "苍环",
+              "score": 10.594342
+            }
+          ]
+        },
+        {
+          "id": "g6",
+          "lang": "zh",
+          "candidates": [
+            {
+              "rank": 1,
+              "workId": "W004397",
+              "accession": "沪1004397",
+              "title": "银尊",
+              "score": 110.220992
+            },
+            {
+              "rank": 2,
+              "workId": "W000137",
+              "accession": "沪1000137",
+              "title": "朱戈",
+              "score": 56.153092
+            },
+            {
+              "rank": 3,
+              "workId": "W001589",
+              "accession": "沪1001589",
+              "title": "露胄",
+              "score": 53.450249
+            },
+            {
+              "rank": 4,
+              "workId": "W005669",
+              "accession": "沪1005669",
+              "title": "雪钟",
+              "score": 47.558465
+            },
+            {
+              "rank": 5,
+              "workId": "W003690",
+              "accession": "陕1003690",
+              "title": "朱箫",
+              "score": 46.773169
+            },
+            {
+              "rank": 6,
+              "workId": "W001185",
+              "accession": "沪1001185",
+              "title": "黑盂",
+              "score": 46.612455
+            },
+            {
+              "rank": 7,
+              "workId": "W001105",
+              "accession": "沪1001105",
+              "title": "银胄",
+              "score": 45.960575
+            },
+            {
+              "rank": 8,
+              "workId": "W004577",
+              "accession": "沪1004577",
+              "title": "铜灯",
+              "score": 45.926912
+            },
+            {
+              "rank": 9,
+              "workId": "W002729",
+              "accession": "沪1002729",
+              "title": "碧笛",
+              "score": 44.30166
+            },
+            {
+              "rank": 10,
+              "workId": "W000841",
+              "accession": "沪1000841",
+              "title": "绛爵",
+              "score": 43.953424
+            }
+          ]
+        },
+        {
+          "id": "g7",
+          "lang": "zh",
+          "candidates": [
+            {
+              "rank": 1,
+              "workId": "W005128",
+              "accession": "故1005128",
+              "title": "紫盂",
+              "score": 86.479679
+            },
+            {
+              "rank": 2,
+              "workId": "W001496",
+              "accession": "故1001496",
+              "title": "青盂",
+              "score": 50.404015
+            },
+            {
+              "rank": 3,
+              "workId": "W004228",
+              "accession": "故1004228",
+              "title": "黄鼓",
+              "score": 43.363648
+            },
+            {
+              "rank": 4,
+              "workId": "W004485",
+              "accession": "沪1004485",
+              "title": "紫盂",
+              "score": 40.816905
+            },
+            {
+              "rank": 5,
+              "workId": "W000988",
+              "accession": "故1000988",
+              "title": "雪簋",
+              "score": 40.687576
+            },
+            {
+              "rank": 6,
+              "workId": "W001468",
+              "accession": "故1001468",
+              "title": "云盏",
+              "score": 40.360839
+            },
+            {
+              "rank": 7,
+              "workId": "W003453",
+              "accession": "沪1003453",
+              "title": "彩盂",
+              "score": 40.157851
+            },
+            {
+              "rank": 8,
+              "workId": "W003528",
+              "accession": "故1003528",
+              "title": "雪琮",
+              "score": 39.894184
+            },
+            {
+              "rank": 9,
+              "workId": "W003068",
+              "accession": "故1003068",
+              "title": "黑炉",
+              "score": 39.829483
+            },
+            {
+              "rank": 10,
+              "workId": "W005616",
+              "accession": "故1005616",
+              "title": "白洗",
+              "score": 39.460189
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mixed-full",
+      "label": "跨语种混组，恰好满组",
+      "mode": "mixed",
+      "inputs": [
+        {
+          "id": "m0",
+          "lang": "zh",
+          "text": "墨 与 骨 箫 藏品 鱼 件 刻 圆 保存 战国 的 服饰 之 箫 状态 窑变 此 骨 墨 较为 上海博物馆 并 鱼 刻 完好 均匀 及 圆 有 战国 年代 年 代 保 存 清 晰 较 为 工 艺 规 整 档 案 色 泽 库 房 基 本 登 记 较 为 藏 品 藏 鱼箫"
+        },
+        {
+          "id": "m1",
+          "lang": "en",
+          "text": "azure of bronze from box object phoenix a applied the short preserved Warring_States of ritual box condition crazing from bronze azure rather Palace_Museum by phoenix this applied intact condition is short Warring_States surface rather rather fluent preserved intact colour condition provenance rather fluent mainly rather record dimensions decoration fluent object decoration provenance preserved object object dimensions period mainly acquired phoenix-box"
+        },
+        {
+          "id": "m2",
+          "lang": "fr",
+          "text": "azur le jade des aiguière objet poisson et ajouré rond conservé Yuan un présentation aiguière état bulles du jade sur azur plutôt Musée_provincial_du_Liaoning avec poisson de ajouré intact registre du rond Yuan réserve ligne régulier ancienne_collection état fin forme objet objet conservé dimensions essentiellement archive exécution couleur fluide description ensemble époque conservé uniforme objet dimensions objet provenance registre poids aiguière-poisson"
+        },
+        {
+          "id": "m3",
+          "lang": "de",
+          "text": "schwarz aus Gold Dreifuß Objekt Pfingstrose und gewebt rund erhalten Republik eine Ausstellung das Dreifuß Zustand Korrosion des Gold ein schwarz ziemlich Geschichtsmuseum_Shaanxi eine Pfingstrose das gewebt intakt Epoche des rund ein Republik klar Objekt erhalten erhalten erhalten Objekt Ausführung überwiegend überwiegend Objekt insgesamt Maße Kassette Depot gleichmäßig registriert überwiegend insgesamt Objekt gleichmäßig Zustand erhalten Vollständigkeit Ausführung Maße Vollständigkeit PfingstroseDreifuß"
+        },
+        {
+          "id": "m4",
+          "lang": "ja",
+          "text": "雪 は 骨 を 盂 資料 八宝 に 透彫 件 方 保存 唐 は 副葬 盂 状態 貫入 を 骨 雪 やや 上海博物館 この 八宝 は 透彫 完好 整然 が 方 唐 完好 保 存 来 歴 資 料 ほ ぼ 造 形 明 瞭 箱 均 一 表 面 や や 資 料 均 一 記 載 均 八宝盂"
+        },
+        {
+          "id": "m5",
+          "lang": "zh",
+          "text": "黄 有 金 圭 藏品 松 与 髹漆 件 扁 保存 周 器 祭祀 为 圭 状态 锈蚀 与 金 黄 较为 故宫博物院 件 松 髹漆 完好 完好 的 扁 周 登记 较 为 记 录 完 好 线 条 藏 品 描 述 状 态 流 畅 藏 品 工 艺 表 面 较 为 重 量 入 松圭"
+        },
+        {
+          "id": "m6",
+          "lang": "en",
+          "text": "snow an porcelain of seal object plum and inlaid a long preserved Yuan an display seal condition matte of porcelain from snow rather Liaoning_Provincial_Museum a plum the inlaid intact box of long Yuan line rather line provenance object storehouse preserved preserved object box weight preserved preserved clear defined overall preserved condition fine even period regular even object even description plum-seal"
+        },
+        {
+          "id": "m7",
+          "lang": "fr",
+          "text": "blanc en terre_cuite niche objet pin le brodé rond conservé Qing des présentation avec niche état craquelure un terre_cuite du blanc plutôt Musée_d_histoire_du_Shaanxi des pin avec brodé intact provenance un rond Qing description essentiellement objet couleur exécution objet ensemble époque ancienne_collection objet objet décor objet objet surface surface description réserve état poids uniforme ensemble ensemble provenance ancienne_collection objet conservé niche-pin"
+        }
+      ],
+      "expected": [
+        {
+          "id": "m0",
+          "lang": "zh",
+          "candidates": [
+            {
+              "rank": 1,
+              "workId": "W000601",
+              "accession": "沪1000601",
+              "title": "墨箫",
+              "score": 96.402882
+            },
+            {
+              "rank": 2,
+              "workId": "W004027",
+              "accession": "辽1004027",
+              "title": "朱箫",
+              "score": 42.268892
+            },
+            {
+              "rank": 3,
+              "workId": "W002743",
+              "accession": "辽1002743",
+              "title": "彩璧",
+              "score": 41.685488
+            },
+            {
+              "rank": 4,
+              "workId": "W004693",
+              "accession": "沪1004693",
+              "title": "霞碗",
+              "score": 40.443473
+            },
+            {
+              "rank": 5,
+              "workId": "W001799",
+              "accession": "辽1001799",
+              "title": "绛箫",
+              "score": 40.011093
+            },
+            {
+              "rank": 6,
+              "workId": "W000241",
+              "accession": "沪1000241",
+              "title": "雪瓶",
+              "score": 39.981494
+            },
+            {
+              "rank": 7,
+              "workId": "W005165",
+              "accession": "沪1005165",
+              "title": "青笔",
+              "score": 39.552259
+            },
+            {
+              "rank": 8,
+              "workId": "W003001",
+              "accession": "沪1003001",
+              "title": "雪罐",
+              "score": 39.511819
+            },
+            {
+              "rank": 9,
+              "workId": "W004951",
+              "accession": "辽1004951",
+              "title": "朱纸",
+              "score": 39.236041
+            },
+            {
+              "rank": 10,
+              "workId": "W002041",
+              "accession": "沪1002041",
+              "title": "霜案",
+              "score": 38.200667
+            }
+          ]
+        },
+        {
+          "id": "m1",
+          "lang": "en",
+          "candidates": [
+            {
+              "rank": 1,
+              "workId": "W001020",
+              "accession": "故1001020",
+              "title": "azure box",
+              "score": 45.205667
+            },
+            {
+              "rank": 2,
+              "workId": "W001716",
+              "accession": "故1001716",
+              "title": "azure toilet-box",
+              "score": 29.957032
+            },
+            {
+              "rank": 3,
+              "workId": "W003448",
+              "accession": "故1003448",
+              "title": "bronze jar",
+              "score": 27.6085
+            },
+            {
+              "rank": 4,
+              "workId": "W001951",
+              "accession": "辽1001951",
+              "title": "azure wine-vessel",
+              "score": 26.590771
+            },
+            {
+              "rank": 5,
+              "workId": "W000020",
+              "accession": "故1000020",
+              "title": "azure hairpin",
+              "score": 24.621102
+            },
+            {
+              "rank": 6,
+              "workId": "W001745",
+              "accession": "沪1001745",
+              "title": "vermilion jar",
+              "score": 24.595813
+            },
+            {
+              "rank": 7,
+              "workId": "W002101",
+              "accession": "沪1002101",
+              "title": "azure tally",
+              "score": 24.24819
+            },
+            {
+              "rank": 8,
+              "workId": "W004505",
+              "accession": "沪1004505",
+              "title": "purple jar",
+              "score": 23.532453
+            },
+            {
+              "rank": 9,
+              "workId": "W004576",
+              "accession": "故1004576",
+              "title": "azure sword",
+              "score": 23.427746
+            },
+            {
+              "rank": 10,
+              "workId": "W004076",
+              "accession": "故1004076",
+              "title": "azure censer",
+              "score": 23.219016
+            }
+          ]
+        },
+        {
+          "id": "m2",
+          "lang": "fr",
+          "candidates": [
+            {
+              "rank": 1,
+              "workId": "W001439",
+              "accession": "辽1001439",
+              "title": "aiguière azur",
+              "score": 54.348693
+            },
+            {
+              "rank": 2,
+              "workId": "W004523",
+              "accession": "辽1004523",
+              "title": "aiguière azur",
+              "score": 31.178274
+            },
+            {
+              "rank": 3,
+              "workId": "W005267",
+              "accession": "辽1005267",
+              "title": "aiguière azur",
+              "score": 29.845237
+            },
+            {
+              "rank": 4,
+              "workId": "W002061",
+              "accession": "沪1002061",
+              "title": "vase azur",
+              "score": 28.717807
+            },
+            {
+              "rank": 5,
+              "workId": "W005815",
+              "accession": "辽1005815",
+              "title": "carillon azur",
+              "score": 28.689574
+            },
+            {
+              "rank": 6,
+              "workId": "W002355",
+              "accession": "辽1002355",
+              "title": "bouclier azur",
+              "score": 27.846737
+            },
+            {
+              "rank": 7,
+              "workId": "W001091",
+              "accession": "辽1001091",
+              "title": "aiguière cramoisi",
+              "score": 27.423182
+            },
+            {
+              "rank": 8,
+              "workId": "W005813",
+              "accession": "沪1005813",
+              "title": "aiguière azur",
+              "score": 26.73066
+            },
+            {
+              "rank": 9,
+              "workId": "W004772",
+              "accession": "故1004772",
+              "title": "éventail azur",
+              "score": 26.611865
+            },
+            {
+              "rank": 10,
+              "workId": "W004243",
+              "accession": "辽1004243",
+              "title": "aiguière indigo",
+              "score": 26.485874
+            }
+          ]
+        },
+        {
+          "id": "m3",
+          "lang": "de",
+          "candidates": [
+            {
+              "rank": 1,
+              "workId": "W001858",
+              "accession": "陕1001858",
+              "title": "schwarz Dreifuß",
+              "score": 57.284826
+            },
+            {
+              "rank": 2,
+              "workId": "W002774",
+              "accession": "陕1002774",
+              "title": "Schnee Dreifuß",
+              "score": 29.967658
+            },
+            {
+              "rank": 3,
+              "workId": "W005012",
+              "accession": "故1005012",
+              "title": "schwarz Dreifuß",
+              "score": 26.400663
+            },
+            {
+              "rank": 4,
+              "workId": "W001849",
+              "accession": "沪1001849",
+              "title": "Tau Dreifuß",
+              "score": 26.163317
+            },
+            {
+              "rank": 5,
+              "workId": "W002657",
+              "accession": "沪1002657",
+              "title": "vielfarbig Dreifuß",
+              "score": 26.1023
+            },
+            {
+              "rank": 6,
+              "workId": "W002884",
+              "accession": "故1002884",
+              "title": "Schnee Dreifuß",
+              "score": 25.978247
+            },
+            {
+              "rank": 7,
+              "workId": "W002236",
+              "accession": "故1002236",
+              "title": "schwarz Dreifuß",
+              "score": 25.476611
+            },
+            {
+              "rank": 8,
+              "workId": "W003034",
+              "accession": "陕1003034",
+              "title": "jadegrün Dreifuß",
+              "score": 23.951634
+            },
+            {
+              "rank": 9,
+              "workId": "W005902",
+              "accession": "陕1005902",
+              "title": "vielfarbig Dampfer",
+              "score": 23.807184
+            },
+            {
+              "rank": 10,
+              "workId": "W004071",
+              "accession": "辽1004071",
+              "title": "weiß Dreifuß",
+              "score": 23.79977
+            }
+          ]
+        },
+        {
+          "id": "m4",
+          "lang": "ja",
+          "candidates": [
+            {
+              "rank": 1,
+              "workId": "W002277",
+              "accession": "沪1002277",
+              "title": "雪盂",
+              "score": 96.91744
+            },
+            {
+              "rank": 2,
+              "workId": "W004857",
+              "accession": "沪1004857",
+              "title": "青皿",
+              "score": 50.804006
+            },
+            {
+              "rank": 3,
+              "workId": "W001400",
+              "accession": "故1001400",
+              "title": "雪盂",
+              "score": 48.784826
+            },
+            {
+              "rank": 4,
+              "workId": "W004199",
+              "accession": "辽1004199",
+              "title": "雪盂",
+              "score": 48.777869
+            },
+            {
+              "rank": 5,
+              "workId": "W000571",
+              "accession": "辽1000571",
+              "title": "雪壺",
+              "score": 47.807565
+            },
+            {
+              "rank": 6,
+              "workId": "W002235",
+              "accession": "辽1002235",
+              "title": "黄矛",
+              "score": 46.39927
+            },
+            {
+              "rank": 7,
+              "workId": "W001797",
+              "accession": "沪1001797",
+              "title": "雪盉",
+              "score": 43.524954
+            },
+            {
+              "rank": 8,
+              "workId": "W000331",
+              "accession": "辽1000331",
+              "title": "雪盂",
+              "score": 43.361337
+            },
+            {
+              "rank": 9,
+              "workId": "W000145",
+              "accession": "沪1000145",
+              "title": "碧硯",
+              "score": 43.253965
+            },
+            {
+              "rank": 10,
+              "workId": "W000133",
+              "accession": "沪1000133",
+              "title": "霜硯",
+              "score": 43.238819
+            }
+          ]
+        },
+        {
+          "id": "m5",
+          "lang": "zh",
+          "candidates": [
+            {
+              "rank": 1,
+              "workId": "W002696",
+              "accession": "故1002696",
+              "title": "黄圭",
+              "score": 91.044687
+            },
+            {
+              "rank": 2,
+              "workId": "W005472",
+              "accession": "故1005472",
+              "title": "露灯",
+              "score": 43.139668
+            },
+            {
+              "rank": 3,
+              "workId": "W000476",
+              "accession": "故1000476",
+              "title": "朱玺",
+              "score": 42.16078
+            },
+            {
+              "rank": 4,
+              "workId": "W003776",
+              "accession": "故1003776",
+              "title": "赤瓶",
+              "score": 41.435624
+            },
+            {
+              "rank": 5,
+              "workId": "W002860",
+              "accession": "故1002860",
+              "title": "露杖",
+              "score": 40.770083
+            },
+            {
+              "rank": 6,
+              "workId": "W002224",
+              "accession": "故1002224",
+              "title": "青鬲",
+              "score": 38.44956
+            },
+            {
+              "rank": 7,
+              "workId": "W001960",
+              "accession": "故1001960",
+              "title": "素鼎",
+              "score": 38.351094
+            },
+            {
+              "rank": 8,
+              "workId": "W003904",
+              "accession": "故1003904",
+              "title": "赤圭",
+              "score": 38.018336
+            },
+            {
+              "rank": 9,
+              "workId": "W004612",
+              "accession": "故1004612",
+              "title": "雪圭",
+              "score": 37.877403
+            },
+            {
+              "rank": 10,
+              "workId": "W002132",
+              "accession": "故1002132",
+              "title": "黄罐",
+              "score": 37.421149
+            }
+          ]
+        },
+        {
+          "id": "m6",
+          "lang": "en",
+          "candidates": [
+            {
+              "rank": 1,
+              "workId": "W003115",
+              "accession": "辽1003115",
+              "title": "snow seal",
+              "score": 46.909033
+            },
+            {
+              "rank": 2,
+              "workId": "W002115",
+              "accession": "辽1002115",
+              "title": "snow seal",
+              "score": 29.555982
+            },
+            {
+              "rank": 3,
+              "workId": "W000115",
+              "accession": "辽1000115",
+              "title": "dew tablet",
+              "score": 27.607206
+            },
+            {
+              "rank": 4,
+              "workId": "W005643",
+              "accession": "辽1005643",
+              "title": "snow seal",
+              "score": 26.942686
+            },
+            {
+              "rank": 5,
+              "workId": "W005568",
+              "accession": "故1005568",
+              "title": "snow seal",
+              "score": 26.432501
+            },
+            {
+              "rank": 6,
+              "workId": "W000869",
+              "accession": "沪1000869",
+              "title": "snow seal",
+              "score": 25.44419
+            },
+            {
+              "rank": 7,
+              "workId": "W004015",
+              "accession": "辽1004015",
+              "title": "white disc",
+              "score": 25.377762
+            },
+            {
+              "rank": 8,
+              "workId": "W002371",
+              "accession": "辽1002371",
+              "title": "silver seal",
+              "score": 25.03064
+            },
+            {
+              "rank": 9,
+              "workId": "W000187",
+              "accession": "辽1000187",
+              "title": "snow imperial-seal",
+              "score": 24.868191
+            },
+            {
+              "rank": 10,
+              "workId": "W000595",
+              "accession": "辽1000595",
+              "title": "indigo staff",
+              "score": 24.217177
+            }
+          ]
+        },
+        {
+          "id": "m7",
+          "lang": "fr",
+          "candidates": [
+            {
+              "rank": 1,
+              "workId": "W003534",
+              "accession": "陕1003534",
+              "title": "niche blanc",
+              "score": 55.715378
+            },
+            {
+              "rank": 2,
+              "workId": "W001413",
+              "accession": "沪1001413",
+              "title": "niche blanc",
+              "score": 31.048663
+            },
+            {
+              "rank": 3,
+              "workId": "W002178",
+              "accession": "陕1002178",
+              "title": "tablette neige",
+              "score": 28.652805
+            },
+            {
+              "rank": 4,
+              "workId": "W005406",
+              "accession": "陕1005406",
+              "title": "trépied vermillon",
+              "score": 27.556777
+            },
+            {
+              "rank": 5,
+              "workId": "W002772",
+              "accession": "故1002772",
+              "title": "support blanc",
+              "score": 27.532347
+            },
+            {
+              "rank": 6,
+              "workId": "W005550",
+              "accession": "陕1005550",
+              "title": "coffret céladon",
+              "score": 27.01761
+            },
+            {
+              "rank": 7,
+              "workId": "W004006",
+              "accession": "陕1004006",
+              "title": "aiguière céladon",
+              "score": 26.9408
+            },
+            {
+              "rank": 8,
+              "workId": "W003366",
+              "accession": "陕1003366",
+              "title": "parapluie blanc",
+              "score": 26.800303
+            },
+            {
+              "rank": 9,
+              "workId": "W001705",
+              "accession": "沪1001705",
+              "title": "couteau blanc",
+              "score": 26.529289
+            },
+            {
+              "rank": 10,
+              "workId": "W001832",
+              "accession": "故1001832",
+              "title": "soucoupe blanc",
+              "score": 26.064387
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
